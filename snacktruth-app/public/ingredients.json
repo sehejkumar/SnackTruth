@@ -1,0 +1,1483 @@
+[
+  {
+    "id": 1,
+    "name": "Acesulfame potassium",
+    "cleanName": "Acesulfame potassium",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Trident Gum Original",
+      "Guarana zero",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "ZERO-CALORIE SWEETENER WITH ASPARTAME AND ACESULFAME POTASSIUM",
+      "Zero calorie sweetener"
+    ],
+    "brands": [
+      "Mondelez International, Inc.",
+      "Trident",
+      "BAWLS Acquisition LLC",
+      "Target Stores",
+      "Associated Wholesale Grocers, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Acesulfame_potassium_Structural_Formula_V1.svg/250px-Acesulfame_potassium_Structural_Formula_V1.svg.png"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Allulose",
+    "cleanName": "Allulose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "RxSugar"
+    ],
+    "brands": [
+      "RxSugar"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Psicose.png/250px-Psicose.png"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Annatto",
+    "cleanName": "Annatto",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Pasta de Achiote",
+      "Knorr, sazon, seasoning with coriander & annatto",
+      "ANNATTO SEED SEASONING, ANNATTO SEED",
+      "Reduced fat ice cream, vanilla",
+      "Organic Microwave Popcorn"
+    ],
+    "brands": [
+      "Knorr,  Unilever",
+      "Wild Harvest",
+      "La Perla Spice Co. Inc.",
+      "Goya",
+      "Giant Eagle, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 7,
+    "name": "Aspartame (Equal, AminoSweet)",
+    "cleanName": "Aspartame",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Trident Gum Original",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "ZERO-CALORIE SWEETENER WITH ASPARTAME AND ACESULFAME POTASSIUM",
+      "Zero calorie sweetener",
+      "Sugar free gum"
+    ],
+    "brands": [
+      "Mondelez International, Inc.",
+      "Trident",
+      "Target Stores",
+      "Wm. Wrigley Jr. Company",
+      "Associated Wholesale Grocers, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Aspartame.svg/250px-Aspartame.svg.png"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Azodicarbonamide",
+    "cleanName": "Azodicarbonamide",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "ENRICHED BLEACHED WHEAT FLOUR",
+      "Plain pita chips",
+      "Pan Sobao Sweet Bread",
+      "The Authentic Puertorican Bread"
+    ],
+    "brands": [
+      "Sajouna",
+      "Pasteleria Cidrines, Inc.",
+      "GS1 Mexico",
+      "Cidrines"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Azodicarbonamide.png/250px-Azodicarbonamide.png"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Butylated hydroxyanisole (bha)",
+    "cleanName": "Butylated hydroxyanisole",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Fresh Pork Sausage"
+    ],
+    "brands": [
+      "Kirby & Holloway Provision"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg/220px-2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg.png"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Butylated hydroxytoluene (bht)",
+    "cleanName": "Butylated hydroxytoluene",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "PEARLIZED JIMMIES SPRING SPRINKLES",
+      "Key lime almonds",
+      "Soda",
+      "Sprinkles jimmies",
+      "PINK JIMMIES SPRINKLES"
+    ],
+    "brands": [
+      "Goya,  Goya Foods  Inc.",
+      "GNS Foods, Inc.",
+      "Wilton Industries Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/2%2C6-bis%281%2C1-dimethylethyl%29-4-methylphenol.svg/250px-2%2C6-bis%281%2C1-dimethylethyl%29-4-methylphenol.svg.png"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Caffeine",
+    "cleanName": "Caffeine",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Guarana zero",
+      "ACAI CHUNKS WITH GUARANA, GUARANA"
+    ],
+    "brands": [
+      "BAWLS Acquisition LLC",
+      "Wegmans Food Markets, Inc. "
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Caffeine_structure.svg/250px-Caffeine_structure.svg.png"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Caramel coloring",
+    "cleanName": "Caramel coloring",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "No High Fructose Corn Syrup"
+    ],
+    "brands": [
+      "Maeday"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 18,
+    "name": "Carmine (cochineal)",
+    "cleanName": "Carmine",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Fruit Cocktail In Artificially Sweetened Water",
+      "Fruit cocktail"
+    ],
+    "brands": [
+      "Hy-Top",
+      "Food Lion"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Carmine.svg/250px-Carmine.svg.png"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Carrageenan",
+    "cleanName": "Carrageenan",
+    "alternatives": [
+      "Lecithin",
+      "Guar gum",
+      "Xanthan gum"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Thickener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Heavy Whipping Cream",
+      "Gourmet Fresh Heavy Whipping Cream",
+      "Reduced fat ice cream, vanilla",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream"
+    ],
+    "brands": [
+      "Prairie Farms Dairy, Inc.",
+      "Giant Eagle, Inc.",
+      "Promised Land Dairy",
+      "Dreyer's Grand Ice Cream Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 20,
+    "name": "Casein (sodium caseinate)",
+    "cleanName": "Casein",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Peanuts sugar free chocolate candy",
+      "CASEIN PROTEIN 25 G MICELLAR CASEIN POWDER, CHOCOLATE, CHOCOLATE"
+    ],
+    "brands": [
+      "eSupplements, LLC",
+      "Russell Stover"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 21,
+    "name": "Corn Syrup",
+    "cleanName": "Corn Syrup",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Obesity",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "barbeque seasoned pork chops",
+      "Ketchup",
+      "CORN SYRUP, DARK",
+      "SWEET KETTLE CORN, SWEET",
+      "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP",
+      "TROPICAL TIE-DYE MINI ROLLS, TROPICAL TIE-DYE",
+      "Soda",
+      "DARK CORN SYRUP",
+      "QUININE TONIC WATER, QUININE",
+      "Meijer, applause, low sodium crackers",
+      "Worcestershire sauce",
+      "Tropical Tie-Dye Fruit Flavored Snacks Rolls, Tropical Tie-Dye",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream"
+    ],
+    "brands": [
+      "Meijer",
+      "Stater Bros. Markets Inc.",
+      "Hormel",
+      "Topmax Corporation",
+      "Dreyer's Grand Ice Cream Inc.",
+      "Target Stores",
+      "The Hampton Popcorn Company, Inc.",
+      "Filbert's Dist. & Bottling Co., Inc.",
+      "Goya,  Goya Foods  Inc.",
+      "Associated Wholesale Grocers, Inc.",
+      "FRUIT ROLL-UPS",
+      "General Mills, Inc.",
+      "Hunts"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Corn_syrup.jpg/250px-Corn_syrup.jpg"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Dextrose",
+    "cleanName": "Dextrose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Obesity",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "barbeque seasoned pork chops",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream",
+      "Rub, Sriracha Pepper",
+      "Pepperoni",
+      "ZERO-CALORIE SWEETENER WITH ASPARTAME AND ACESULFAME POTASSIUM",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Pan Sobao Sweet Bread",
+      "Pringles, potato crisps, original, original",
+      "Hot & Zesty Pork Sausage",
+      "Premium Homestyle Roast Beef",
+      "Tie-Dye Cookie Kit",
+      "Pork Sausage Patty",
+      "Zero calorie sweetener",
+      "Hearty homestyle corned beef hash, corned beef",
+      "Dextrose",
+      "HyFiber For Kids",
+      "Reduced Sugar Sweetened Dried Cranberries",
+      "Fresh Pork Sausage",
+      "Original Pork Sausage"
+    ],
+    "brands": [
+      "Farmland",
+      "Smithfield Packaged Meats Corp.",
+      "Piggly Wiggly,  Eillien's Candies Inc.",
+      "Medtrition",
+      "Dietz & Watson",
+      "Cidrines",
+      "Hormel",
+      "Dreyer's Grand Ice Cream Inc.",
+      "Pringles",
+      "Target Stores",
+      "Now",
+      "Signature Pick 5",
+      "Associated Wholesale Grocers, Inc.",
+      "Armour",
+      "Kinder's",
+      "Hello Kitty",
+      "Kirby & Holloway Provision"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/D-glucose_lineal.svg/250px-D-glucose_lineal.svg.png"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Diacetyl",
+    "cleanName": "Diacetyl",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Respiratory",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Organic Popcorn Organic Butter Flavor",
+      "Organic Microwave Popcorn",
+      "Saltine crackers pampa"
+    ],
+    "brands": [
+      "Wild Harvest",
+      "Transnational Foods, Inc.",
+      "Field Day Organic,United Natural Foods  Inc., Field Day"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Diacetyl.svg/180px-Diacetyl.svg.png"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Fructose",
+    "cleanName": "Fructose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Ketchup",
+      "CORN SYRUP, DARK",
+      "Soda",
+      "QUININE TONIC WATER, QUININE",
+      "DARK CORN SYRUP",
+      "Meijer, applause, low sodium crackers",
+      "Worcestershire sauce"
+    ],
+    "brands": [
+      "Meijer",
+      "Stater Bros. Markets Inc.",
+      "Target Stores",
+      "Filbert's Dist. & Bottling Co., Inc.",
+      "Goya,  Goya Foods  Inc.",
+      "Associated Wholesale Grocers, Inc.",
+      "Hunts"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Skeletal_Structure_of_Cyclic_D-Fructose.svg/250px-Skeletal_Structure_of_Cyclic_D-Fructose.svg.png"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Ginkgo biloba",
+    "cleanName": "Ginkgo biloba",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Skin Vitality Mandarin, Gingko Biloba, Guarana Skin Nourishing Juice Based Drink, Skin Vitality",
+      "Kombucha",
+      "Ginkgo Biloba Tea"
+    ],
+    "brands": [
+      "AMC JUICES S.L.",
+      "Buddha Teas",
+      "Tapuat, LLC"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/GINKGOBAUM-2.jpg/250px-GINKGOBAUM-2.jpg"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Guarana",
+    "cleanName": "Guarana",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Guarana antarctica",
+      "Skin Vitality Mandarin, Gingko Biloba, Guarana Skin Nourishing Juice Based Drink, Skin Vitality",
+      "SCOOPABLE ACAI WITH GUARANA, GUARANA",
+      "ACAI CHUNKS WITH GUARANA, GUARANA"
+    ],
+    "brands": [
+      "AMC JUICES S.L.",
+      "Wegmans Food Markets, Inc. ",
+      "Multicom Publishing Incorporated",
+      "Antarctica"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Paullinia_cupana_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-234.jpg/250px-Paullinia_cupana_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-234.jpg"
+    }
+  },
+  {
+    "id": 31,
+    "name": "HSH (hydrogenatated starch hydrolysate)",
+    "cleanName": "HSH",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Chopped Kale Salad"
+    ],
+    "brands": [
+      "Whole Foods Market,  Bread & Circus Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 34,
+    "name": "Isomalt",
+    "cleanName": "Isomalt",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Must cubes spearmint flavored sugar fee chewing gum"
+    ],
+    "brands": [
+      "Elite"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/IsomaltV1.svg/250px-IsomaltV1.svg.png"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Lactitol",
+    "cleanName": "Lactitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Reduced fat ice cream, vanilla",
+      "Lait Milk Chocolate",
+      "Dark Chocolate With Stevia Extract",
+      "Cavalier, Dark Belgian Chocolatier"
+    ],
+    "brands": [
+      "Cavalier Nv",
+      "Giant Eagle, Inc.",
+      "Chocolat Stella"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Lactitol.svg/250px-Lactitol.svg.png"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Maltitol",
+    "cleanName": "Maltitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Cool Blasts Peppermint Chews",
+      "Must cubes spearmint flavored sugar fee chewing gum",
+      "Peanuts sugar free chocolate candy",
+      "Cavalier, Dark Belgian Chocolatier"
+    ],
+    "brands": [
+      "Cavalier Nv",
+      "Russell Stover",
+      "Elite",
+      "Ice Breakers"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Maltitol.svg/250px-Maltitol.svg.png"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Mannitol",
+    "cleanName": "Mannitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Cool Blasts Peppermint Chews",
+      "Trident Gum Original",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "Sugar free gum",
+      "Must cubes spearmint flavored sugar fee chewing gum"
+    ],
+    "brands": [
+      "Mondelez International, Inc.",
+      "Trident",
+      "Elite",
+      "Wm. Wrigley Jr. Company",
+      "Ice Breakers"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/D-Mannitol_structure.svg/250px-D-Mannitol_structure.svg.png"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Monk fruit extract",
+    "cleanName": "Monk fruit extract",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Active water"
+    ],
+    "brands": [
+      "Reine River Studio"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 43,
+    "name": "Olestra (olean)",
+    "cleanName": "Olestra",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Oil & Oil Substitutes",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Pringles, potato crisps, original, original"
+    ],
+    "brands": [
+      "Pringles"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Olestra.svg/250px-Olestra.svg.png"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Polydextrose",
+    "cleanName": "Polydextrose",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Reduced Sugar Sweetened Dried Cranberries",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream",
+      "HyFiber For Kids"
+    ],
+    "brands": [
+      "Dreyer's Grand Ice Cream Inc.",
+      "Piggly Wiggly,  Eillien's Candies Inc.",
+      "Medtrition"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 47,
+    "name": "Potassium bromate",
+    "cleanName": "Potassium bromate",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Plain pita chips"
+    ],
+    "brands": [
+      "Sajouna"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Potassium_bromate.png/250px-Potassium_bromate.png"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Potassium chloride (potassium salt)",
+    "cleanName": "Potassium chloride",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "barbeque seasoned pork chops",
+      "Extra fine sea salt + potassium salt blend nature's alternative salt",
+      "Pepperoni"
+    ],
+    "brands": [
+      "Hormel",
+      "Smithfield Packaged Meats Corp.",
+      "Olde Thompson, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Potassium_chloride.jpg/250px-Potassium_chloride.jpg"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Propylene glycol",
+    "cleanName": "Propylene glycol",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "SWEET KETTLE CORN, SWEET",
+      "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP",
+      "Cherry bitters",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream"
+    ],
+    "brands": [
+      "Topmax Corporation",
+      "Fee Brothers, Inc.",
+      "The Hampton Popcorn Company, Inc.",
+      "Dreyer's Grand Ice Cream Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Propylene_glycol.svg/220px-Propylene_glycol.svg.png"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Propyl gallate",
+    "cleanName": "Propyl gallate",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Hot & Zesty Pork Sausage",
+      "The Authentic Puertorican Bread",
+      "Fresh Pork Sausage",
+      "Original Pork Sausage",
+      "Pork Sausage Patty",
+      "Odoms Tennessee Pride Value Fresh Sausage Trim Tube, 2/5 lb."
+    ],
+    "brands": [
+      "Farmland",
+      "Signature Pick 5",
+      "Pasteleria Cidrines, Inc.",
+      "[[Conagra Brands, Inc]]",
+      "Kirby & Holloway Provision"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Propyl_gallate.svg/250px-Propyl_gallate.svg.png"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Quinine",
+    "cleanName": "Quinine",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "QUININE TONIC WATER, QUININE"
+    ],
+    "brands": [
+      "Filbert's Dist. & Bottling Co., Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Quinine.svg/250px-Quinine.svg.png"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Salatrim",
+    "cleanName": "Salatrim",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Oil & Oil Substitutes",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream"
+    ],
+    "brands": [
+      "Dreyer's Grand Ice Cream Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 55,
+    "name": "Salt",
+    "cleanName": "Salt",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "barbeque seasoned pork chops",
+      "SWEET KETTLE CORN, SWEET",
+      "Tomato ketchup",
+      "Saltine crackers pampa",
+      "Simply tomato ketchup bottle",
+      "No High Fructose Corn Syrup",
+      "Caramel Colored Chicken Breast",
+      "IQF Sliced Apples- No Sulfites",
+      "ANNATTO SEED SEASONING, ANNATTO SEED",
+      "Wild Smoked Sockeye Salmon Slices",
+      "Corned Beef Hash",
+      "Skin Vitality Mandarin, Gingko Biloba, Guarana Skin Nourishing Juice Based Drink, Skin Vitality",
+      "Peanuts sugar free chocolate candy",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream",
+      "Rub, Sriracha Pepper",
+      "Ready 2go",
+      "Extra fine sea salt + potassium salt blend nature's alternative salt",
+      "Pepperoni",
+      "The Authentic Puertorican Bread",
+      "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP",
+      "Key lime almonds",
+      "Libby's, corned beef hash",
+      "Meijer, applause, low sodium crackers",
+      "Odoms Tennessee Pride Value Fresh Sausage Trim Tube, 2/5 lb.",
+      "Organic Microwave Popcorn",
+      "100% Natural Tomato Ketchup",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Pan Sobao Sweet Bread",
+      "Sea Salt Seaweed Snack",
+      "Chopped Kale Salad",
+      "Ketchup",
+      "Pringles, potato crisps, original, original",
+      "Hot & Zesty Pork Sausage",
+      "Premium Homestyle Roast Beef",
+      "Tie-Dye Cookie Kit",
+      "HOMEMADE CLASSIC ITALIAN FRA DIAVOLO SAUCE",
+      "Pork Sausage Patty",
+      "Low sodium black beans",
+      "Worcestershire sauce",
+      "Plain pita chips",
+      "Hearty homestyle corned beef hash, corned beef",
+      "TIE-DYE EASTER EGG SUGAR COOKIE KIT, TIE-DYE EASTER EGG",
+      "Organic Popcorn Organic Butter Flavor",
+      "Sea salt fine crystals",
+      "Low sodium black beans, low sodium",
+      "Low sodium garbanzo beans, low sodium",
+      "Pasta de Achiote",
+      "Knorr, sazon, seasoning with coriander & annatto",
+      "UNCOOKED CHICKEN BREAST WRAPPED IN BACON, TOPPED WITH SPICES, AND STUFFED WITH JALAPENOS AND CREAM CHEESE CONTAINS UP TO 12% SOLUTION OF WATER, POTASSIUM CITRATE, SODIUM DIACETATE, POTASSIUM PHOSPHATE, UNCOOKED CHICKEN BREAST",
+      "Fresh Pork Sausage",
+      "Arrabiatta",
+      "Original Pork Sausage",
+      "Smoked Norwegian salmon slices"
+    ],
+    "brands": [
+      "Farmland",
+      "Smithfield Packaged Meats Corp.",
+      "Carmine's",
+      "Cidrines",
+      "Dietz & Watson",
+      "Sajouna",
+      "Hunt's",
+      "J & B Wholesale Distributing Inc.",
+      "La Baleine",
+      "Conagra Brands Inc",
+      "Libby's",
+      "[[Conagra Brands, Inc]]",
+      "Essential Everyday",
+      "carmines broadway feast inc",
+      "Kinder's",
+      "Olde Thompson, Inc.",
+      "MW/TD Inspired, LLC ",
+      "GNS Foods, Inc.",
+      "Heinz",
+      "Topmax Corporation",
+      "Dreyer's Grand Ice Cream Inc.",
+      "Maeday",
+      "Pringles",
+      "Knorr,  Unilever",
+      "The Hampton Popcorn Company, Inc.",
+      "Foppen",
+      "Armour",
+      "Kirby & Holloway Provision",
+      "Tropical Cheese Industries Inc",
+      "Hunts, Hunt's",
+      "Meijer",
+      "Hormel",
+      "Big Y Foods, Inc.",
+      "Signature Pick 5",
+      "Pasteleria Cidrines, Inc.",
+      "Field Day Organic,United Natural Foods  Inc., Field Day",
+      "Goya",
+      "Hunts",
+      "Stater Bros. Markets Inc.",
+      "Ocean's Halo",
+      "Whole Foods Market,  Bread & Circus Inc.",
+      "Transnational Foods, Inc.",
+      "Target Stores",
+      "CHERRY CENTRAL",
+      "La Perla Spice Co. Inc.",
+      "Wild Harvest",
+      "Russell Stover",
+      "Berger Paints Trinidad Limited",
+      "AMC JUICES S.L.",
+      "Hello Kitty"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 56,
+    "name": "Sea salt",
+    "cleanName": "Sea salt",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Rub, Sriracha Pepper",
+      "Sea salt fine crystals",
+      "Extra fine sea salt + potassium salt blend nature's alternative salt",
+      "Premium Homestyle Roast Beef",
+      "Sea Salt Seaweed Snack"
+    ],
+    "brands": [
+      "Ocean's Halo",
+      "Dietz & Watson",
+      "La Baleine",
+      "Kinder's",
+      "Olde Thompson, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 57,
+    "name": "Sodium benzoate (benzoic acid)",
+    "cleanName": "Sodium benzoate",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Pasta de Achiote",
+      "Guarana antarctica",
+      "ANNATTO SEED SEASONING, ANNATTO SEED",
+      "TIE-DYE EASTER EGG SUGAR COOKIE KIT, TIE-DYE EASTER EGG"
+    ],
+    "brands": [
+      "La Perla Spice Co. Inc.",
+      "Target Stores",
+      "Goya",
+      "Antarctica"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sodium_Benzoate_V.1.svg/120px-Sodium_Benzoate_V.1.svg.png"
+    }
+  },
+  {
+    "id": 59,
+    "name": "Sorbitol",
+    "cleanName": "Sorbitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Trident Gum Original",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "Sugar free gum",
+      "Must cubes spearmint flavored sugar fee chewing gum",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream"
+    ],
+    "brands": [
+      "Mondelez International, Inc.",
+      "Dreyer's Grand Ice Cream Inc.",
+      "Trident",
+      "Elite",
+      "Wm. Wrigley Jr. Company"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/D-sorbitol.svg/250px-D-sorbitol.svg.png"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Sucralose (Splenda)",
+    "cleanName": "Sucralose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Fruit cocktail",
+      "Lait Milk Chocolate",
+      "Trident Gum Original",
+      "Guarana zero",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "CASEIN PROTEIN 25 G MICELLAR CASEIN POWDER, CHOCOLATE, CHOCOLATE",
+      "Reduced fat ice cream, vanilla",
+      "Fruit Cocktail In Artificially Sweetened Water"
+    ],
+    "brands": [
+      "Hy-Top",
+      "Mondelez International, Inc.",
+      "Chocolat Stella",
+      "eSupplements, LLC",
+      "BAWLS Acquisition LLC",
+      "Trident",
+      "Food Lion",
+      "Giant Eagle, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Haworth_projection_of_sucralose.svg/250px-Haworth_projection_of_sucralose.svg.png"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Sugar (sucrose)",
+    "cleanName": "Sugar",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "barbeque seasoned pork chops",
+      "Sliced strawberries in sugar",
+      "SWEET KETTLE CORN, SWEET",
+      "Tomato ketchup",
+      "Saltine crackers pampa",
+      "Simply tomato ketchup bottle",
+      "No High Fructose Corn Syrup",
+      "TROPICAL TIE-DYE MINI ROLLS, TROPICAL TIE-DYE",
+      "Caramel Colored Chicken Breast",
+      "Fruit Bits",
+      "Wild Smoked Sockeye Salmon Slices",
+      "Corned Beef Hash",
+      "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream",
+      "Rub, Sriracha Pepper",
+      "SCOOPABLE ACAI WITH GUARANA, GUARANA",
+      "The Authentic Puertorican Bread",
+      "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP",
+      "Key lime almonds",
+      "Libby's, corned beef hash",
+      "Meijer, applause, low sodium crackers",
+      "Tropical Tie-Dye Fruit Flavored Snacks Rolls, Tropical Tie-Dye",
+      "Odoms Tennessee Pride Value Fresh Sausage Trim Tube, 2/5 lb.",
+      "100% Natural Tomato Ketchup",
+      "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+      "Tie-Dye Cookie Kit",
+      "Guarana antarctica",
+      "Sprinkles jimmies",
+      "Worcestershire sauce",
+      "PINK JIMMIES SPRINKLES",
+      "Plain pita chips",
+      "Hearty homestyle corned beef hash, corned beef",
+      "Organic green tea",
+      "TIE-DYE EASTER EGG SUGAR COOKIE KIT, TIE-DYE EASTER EGG",
+      "PEARLIZED JIMMIES SPRING SPRINKLES",
+      "Reduced Sugar Sweetened Dried Cranberries",
+      "UNCOOKED CHICKEN BREAST WRAPPED IN BACON, TOPPED WITH SPICES, AND STUFFED WITH JALAPENOS AND CREAM CHEESE CONTAINS UP TO 12% SOLUTION OF WATER, POTASSIUM CITRATE, SODIUM DIACETATE, POTASSIUM PHOSPHATE, UNCOOKED CHICKEN BREAST"
+    ],
+    "brands": [
+      "Sajouna",
+      "Hunt's",
+      "J & B Wholesale Distributing Inc.",
+      "Conagra Brands Inc",
+      "Libby's",
+      "[[Conagra Brands, Inc]]",
+      "Kinder's",
+      "GNS Foods, Inc.",
+      "Heinz",
+      "Topmax Corporation",
+      "Dreyer's Grand Ice Cream Inc.",
+      "Maeday",
+      "The Hampton Popcorn Company, Inc.",
+      "Armour",
+      "Tropical Cheese Industries Inc",
+      "Hunts, Hunt's",
+      "Meijer",
+      "Piggly Wiggly,  Eillien's Candies Inc.",
+      "Hormel",
+      "Antarctica",
+      "Pasteleria Cidrines, Inc.",
+      "FRUIT ROLL-UPS",
+      "Sun-Maid",
+      "General Mills, Inc.",
+      "Stater Bros. Markets Inc.",
+      "Supervalu, Inc.",
+      "Transnational Foods, Inc.",
+      "Multicom Publishing Incorporated",
+      "Target Stores",
+      "Harney & Sons Tea Corp.",
+      "Wilton Industries Inc.",
+      "Berger Paints Trinidad Limited",
+      "Hello Kitty"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 62,
+    "name": "Sulfites (sulfur dioxide, sodium bisulfite)",
+    "cleanName": "Sulfites",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Fruit Bits",
+      "Worcestershire sauce"
+    ],
+    "brands": [
+      "Stater Bros. Markets Inc.",
+      "Sun-Maid"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 65,
+    "name": "TBHQ (tert-butylhydroquinone)",
+    "cleanName": "TBHQ",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "",
+      "Pure corn oil",
+      "Meijer, applause, low sodium crackers",
+      "1-2-3 100% canola oil"
+    ],
+    "brands": [
+      "Meijer",
+      "Unknown Brand",
+      "Fabrica De Jabon La Corona Sa"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tert-Butylhydroquinone-Skeletal.svg/200px-Tert-Butylhydroquinone-Skeletal.svg.png"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Titanium dioxide",
+    "cleanName": "Titanium dioxide",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "DNA damage",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "SWEET KETTLE CORN, SWEET",
+      "PEARLIZED JIMMIES SPRING SPRINKLES",
+      "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP"
+    ],
+    "brands": [
+      "Topmax Corporation",
+      "Wilton Industries Inc.",
+      "The Hampton Popcorn Company, Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rutile-unit-cell-3D-balls.png/250px-Rutile-unit-cell-3D-balls.png"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Transglutaminase (\"meat glue\")",
+    "cleanName": "Transglutaminase",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Food-borne Illness",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Smoked Norwegian salmon slices",
+      "Wild Smoked Sockeye Salmon Slices"
+    ],
+    "brands": [
+      "Foppen",
+      "Berger Paints Trinidad Limited"
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Coagulation_factor_XIII_1EVU.png/250px-Coagulation_factor_XIII_1EVU.png"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Xylitol",
+    "cleanName": "Xylitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [
+      "Cool Blasts Peppermint Chews",
+      "XYLITOL SWEETENER PACKETS, XYLITOL",
+      "Trident Gum Original",
+      "Xylitol Sweetener",
+      "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+      "Sugar free gum",
+      "Must cubes spearmint flavored sugar fee chewing gum",
+      "SUPREME STEVIA WITH XYLITOL, SUPREME WITH XYLITOL",
+      "Xylitol"
+    ],
+    "brands": [
+      "Stevita Co.",
+      "Mondelez International, Inc.",
+      "Trident",
+      "Elite",
+      "Epic, Epic Xylitol",
+      "Wm. Wrigley Jr. Company",
+      "NOW® Real Food",
+      "Ice Breakers",
+      "Now Health Group Inc."
+    ],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Xylitol-2D-structure.svg/250px-Xylitol-2D-structure.svg.png"
+    }
+  }
+]

@@ -1,0 +1,1433 @@
+[
+  {
+    "id": 1,
+    "name": "Acesulfame potassium",
+    "cleanName": "Acesulfame potassium",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Acesulfame_potassium_Structural_Formula_V1.svg/250px-Acesulfame_potassium_Structural_Formula_V1.svg.png"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Allulose",
+    "cleanName": "Allulose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Psicose.png/250px-Psicose.png"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Aloe vera",
+    "cleanName": "Aloe vera",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/330px-Aloe_vera_flower_inset.png"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Annatto",
+    "cleanName": "Annatto",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 5,
+    "name": "Artificial and natural flavoring",
+    "cleanName": "Artificial and natural flavoring",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 6,
+    "name": "Artificial sweeteners",
+    "cleanName": "Artificial sweeteners",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 7,
+    "name": "Aspartame (Equal, AminoSweet)",
+    "cleanName": "Aspartame",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Aspartame.svg/250px-Aspartame.svg.png"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Autolyzed yeast extract",
+    "cleanName": "Autolyzed yeast extract",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/A_jar_of_Vitam-R_yeast_paste.jpg/250px-A_jar_of_Vitam-R_yeast_paste.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Azodicarbonamide",
+    "cleanName": "Azodicarbonamide",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Azodicarbonamide.png/250px-Azodicarbonamide.png"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Brazzein",
+    "cleanName": "Brazzein",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Brazzeinmj.png/250px-Brazzeinmj.png"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Brominated vegetable oil (bvo)",
+    "cleanName": "Brominated vegetable oil",
+    "alternatives": [
+      "Lecithin",
+      "Guar gum",
+      "Xanthan gum"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Emulsifier",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 12,
+    "name": "Butylated hydroxyanisole (bha)",
+    "cleanName": "Butylated hydroxyanisole",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg/220px-2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg.png"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Butylated hydroxytoluene (bht)",
+    "cleanName": "Butylated hydroxytoluene",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/2%2C6-bis%281%2C1-dimethylethyl%29-4-methylphenol.svg/250px-2%2C6-bis%281%2C1-dimethylethyl%29-4-methylphenol.svg.png"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Caffeine",
+    "cleanName": "Caffeine",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Caffeine_structure.svg/250px-Caffeine_structure.svg.png"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Cannabidiol (CBD)&nbsp;",
+    "cleanName": "Cannabidiol&nbsp;",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 16,
+    "name": "Caramel coloring",
+    "cleanName": "Caramel coloring",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 17,
+    "name": "Carboxymethyl cellulose (cmc, cellulose gum), sodium carboxymethyl cellulose",
+    "cleanName": "Carboxymethyl cellulose, sodium carboxymethyl cellulose",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 18,
+    "name": "Carmine (cochineal)",
+    "cleanName": "Carmine",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Carmine.svg/250px-Carmine.svg.png"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Carrageenan",
+    "cleanName": "Carrageenan",
+    "alternatives": [
+      "Lecithin",
+      "Guar gum",
+      "Xanthan gum"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Thickener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 20,
+    "name": "Casein (sodium caseinate)",
+    "cleanName": "Casein",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 21,
+    "name": "Corn Syrup",
+    "cleanName": "Corn Syrup",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Obesity",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Corn_syrup.jpg/250px-Corn_syrup.jpg"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Cyclamate",
+    "cleanName": "Cyclamate",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Cyclamate_Structural_Formulae_.V.1.svg/250px-Cyclamate_Structural_Formulae_.V.1.svg.png"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Dextrose",
+    "cleanName": "Dextrose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Obesity",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/D-glucose_lineal.svg/250px-D-glucose_lineal.svg.png"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Diacetyl",
+    "cleanName": "Diacetyl",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Respiratory",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Diacetyl.svg/180px-Diacetyl.svg.png"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Fructose",
+    "cleanName": "Fructose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Skeletal_Structure_of_Cyclic_D-Fructose.svg/250px-Skeletal_Structure_of_Cyclic_D-Fructose.svg.png"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Ginkgo biloba",
+    "cleanName": "Ginkgo biloba",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/GINKGOBAUM-2.jpg/250px-GINKGOBAUM-2.jpg"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Guarana",
+    "cleanName": "Guarana",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Paullinia_cupana_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-234.jpg/250px-Paullinia_cupana_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-234.jpg"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Gums: arabic, furcelleran, gellan, ghatti, guar, karaya, locust bean, tragacanth, xanthan",
+    "cleanName": "Gums: arabic, furcelleran, gellan, ghatti, guar, karaya, locust bean, tragacanth, xanthan",
+    "alternatives": [
+      "Lecithin",
+      "Guar gum",
+      "Xanthan gum"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Thickener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 29,
+    "name": "High-fructose corn syrup",
+    "cleanName": "High-fructose corn syrup",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 30,
+    "name": "High-maltose corn syrup",
+    "cleanName": "High-maltose corn syrup",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 31,
+    "name": "HSH (hydrogenatated starch hydrolysate)",
+    "cleanName": "HSH",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 32,
+    "name": "HVP (hydrolyzed vegetable protein)",
+    "cleanName": "HVP",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 33,
+    "name": "Invert sugar",
+    "cleanName": "Invert sugar",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Obesity",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Alpha-D-Glucopyranose.svg/120px-Alpha-D-Glucopyranose.svg.png"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Isomalt",
+    "cleanName": "Isomalt",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/IsomaltV1.svg/250px-IsomaltV1.svg.png"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Lactitol",
+    "cleanName": "Lactitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Lactitol.svg/250px-Lactitol.svg.png"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Lactose",
+    "cleanName": "Lactose",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Beta-D-Lactose.svg/250px-Beta-D-Lactose.svg.png"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Maltitol",
+    "cleanName": "Maltitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Maltitol.svg/250px-Maltitol.svg.png"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Mannitol",
+    "cleanName": "Mannitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/D-Mannitol_structure.svg/250px-D-Mannitol_structure.svg.png"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Monatin",
+    "cleanName": "Monatin",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Monatin.png/250px-Monatin.png"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Monk fruit extract",
+    "cleanName": "Monk fruit extract",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 41,
+    "name": "MSG (monosodium glutamate)",
+    "cleanName": "MSG",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Monosodium_glutamate_Structural_Formula_V1.svg/250px-Monosodium_glutamate_Structural_Formula_V1.svg.png"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Mycoprotein - Quorn",
+    "cleanName": "Mycoprotein - Quorn",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Meat Substitute",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 43,
+    "name": "Olestra (olean)",
+    "cleanName": "Olestra",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Oil & Oil Substitutes",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Olestra.svg/250px-Olestra.svg.png"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Phosphoric acid; phosphates",
+    "cleanName": "Phosphoric acid; phosphates",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Vitamins & Supplements",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 45,
+    "name": "Polydextrose",
+    "cleanName": "Polydextrose",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 46,
+    "name": "Polysorbate 60, 65, and 80",
+    "cleanName": "Polysorbate 60, 65, and 80",
+    "alternatives": [
+      "Lecithin",
+      "Guar gum",
+      "Xanthan gum"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Emulsifier",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 47,
+    "name": "Potassium bromate",
+    "cleanName": "Potassium bromate",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Potassium_bromate.png/250px-Potassium_bromate.png"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Potassium chloride (potassium salt)",
+    "cleanName": "Potassium chloride",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Potassium_chloride.jpg/250px-Potassium_chloride.jpg"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Potassium iodate",
+    "cleanName": "Potassium iodate",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potassium-iodate-unit-cell-3D-balls.png/250px-Potassium-iodate-unit-cell-3D-balls.png"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Propylene glycol",
+    "cleanName": "Propylene glycol",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Propylene_glycol.svg/220px-Propylene_glycol.svg.png"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Propyl gallate",
+    "cleanName": "Propyl gallate",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Propyl_gallate.svg/250px-Propyl_gallate.svg.png"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Quinine",
+    "cleanName": "Quinine",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Quinine.svg/250px-Quinine.svg.png"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Saccharin",
+    "cleanName": "Saccharin",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Saccharin.svg/170px-Saccharin.svg.png"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Salatrim",
+    "cleanName": "Salatrim",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Oil & Oil Substitutes",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 55,
+    "name": "Salt",
+    "cleanName": "Salt",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 56,
+    "name": "Sea salt",
+    "cleanName": "Sea salt",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Flavoring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 57,
+    "name": "Sodium benzoate (benzoic acid)",
+    "cleanName": "Sodium benzoate",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sodium_Benzoate_V.1.svg/120px-Sodium_Benzoate_V.1.svg.png"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Sodium nitrate (nitrite)&nbsp;",
+    "cleanName": "Sodium nitrate&nbsp;",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 59,
+    "name": "Sorbitol",
+    "cleanName": "Sorbitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/D-sorbitol.svg/250px-D-sorbitol.svg.png"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Sucralose (Splenda)",
+    "cleanName": "Sucralose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Haworth_projection_of_sucralose.svg/250px-Haworth_projection_of_sucralose.svg.png"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Sugar (sucrose)",
+    "cleanName": "Sugar",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 62,
+    "name": "Sulfites (sulfur dioxide, sodium bisulfite)",
+    "cleanName": "Sulfites",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Allergies & Sensitivities",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 63,
+    "name": "Synthetic food dyes",
+    "cleanName": "Synthetic food dyes",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "Neurological & Behavioral",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 64,
+    "name": "Tagatose",
+    "cleanName": "Tagatose",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Tagatose.png/250px-Tagatose.png"
+    }
+  },
+  {
+    "id": 65,
+    "name": "TBHQ (tert-butylhydroquinone)",
+    "cleanName": "TBHQ",
+    "alternatives": [
+      "Vitamin E (tocopherols)",
+      "Rosemary extract",
+      "Vinegar"
+    ],
+    "whyHarmful": "Cancer",
+    "useCase": "Preservative",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tert-Butylhydroquinone-Skeletal.svg/200px-Tert-Butylhydroquinone-Skeletal.svg.png"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Titanium dioxide",
+    "cleanName": "Titanium dioxide",
+    "alternatives": [
+      "Annatto",
+      "Beta-carotene",
+      "Turmeric",
+      "Beetroot Red"
+    ],
+    "whyHarmful": "DNA damage",
+    "useCase": "Coloring",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rutile-unit-cell-3D-balls.png/250px-Rutile-unit-cell-3D-balls.png"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Trans fat (partially hydrogenated vegetable oil)",
+    "cleanName": "Trans fat",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Cardiovascular",
+    "useCase": "Oil & Oil Substitutes",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": null
+    }
+  },
+  {
+    "id": 68,
+    "name": "Transglutaminase (\"meat glue\")",
+    "cleanName": "Transglutaminase",
+    "alternatives": [
+      "Natural alternatives",
+      "Safer additives"
+    ],
+    "whyHarmful": "Food-borne Illness",
+    "useCase": "Other",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Coagulation_factor_XIII_1EVU.png/250px-Coagulation_factor_XIII_1EVU.png"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Xylitol",
+    "cleanName": "Xylitol",
+    "alternatives": [
+      "Stevia",
+      "Monk fruit extract",
+      "Erythritol"
+    ],
+    "whyHarmful": "Digestive",
+    "useCase": "Sweetener",
+    "overconsumption": "Long-term overconsumption may lead to health issues. See 'Why It's Harmful' for specifics.",
+    "whereProduced": "Synthesized chemically in industrial facilities worldwide.",
+    "specificFoods": [],
+    "brands": [],
+    "media": {
+      "map": null,
+      "text": "Data attained from the Center for Science in the Public Interest and Wikipedia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Xylitol-2D-structure.svg/250px-Xylitol-2D-structure.svg.png"
+    }
+  }
+]

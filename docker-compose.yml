@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: ./snacktruth-backend
+      dockerfile: dockerfile   
+    working_dir: /app
+    command: gunicorn --workers 3 --bind 0.0.0.0:5000 wsgi:app
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./snacktruth-backend/.env
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./snacktruth-backend:/app
+    restart: unless-stopped

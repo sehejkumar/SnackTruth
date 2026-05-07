@@ -1,0 +1,252 @@
+{
+  "generic_foods": [
+    {
+      "id": 1,
+      "name": "Plain Yogurt",
+      "average_price": 2.50,
+      "characteristics": ["contains dairy allergens", "gluten-free", "not vegan"],
+      "nutritional_value": {
+        "energy_kcal": 97,
+        "fat_g": 3,
+        "carbohydrates_g": 9.4,
+        "proteins_g": 8
+      },
+      "ingredients": "Cultured pasteurized milk, live active cultures",
+      "brands": ["Danone", "Chobani"],
+      "harmful_ingredients": ["BHA"],
+      "media": {
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Turkish_strained_yogurt.jpg/500px-Turkish_strained_yogurt.jpg",
+        "video": "https://example.com/yogurt-production-video.mp4",
+        "text": "High in probiotics and calcium. Good source of protein and beneficial for gut health."
+      }
+    },
+    {
+      "id": 2,
+      "name": "Cola Soda",
+      "average_price": 1.80,
+      "characteristics": ["gluten-free", "vegan", "high sugar"],
+      "nutritional_value": {
+        "energy_kcal": 140,
+        "fat_g": 0,
+        "carbohydrates_g": 39,
+        "proteins_g": 0
+      },
+      "ingredients": "Carbonated water, high fructose corn syrup, caramel color, phosphoric acid, natural flavors, caffeine",
+      "brands": ["Danone"],
+      "harmful_ingredients": ["Acrylamide", "4-MEI"],
+      "media": {
+        "photo": "https://sodasense.com/cdn/shop/articles/History_of_Soda_-_Soda_Sense.png?v=1721755702",
+        "video": "https://example.com/fruit-yogurt-making.mp4",
+        "text": "Contains high amounts of sugar and caffeine. Caramel coloring may contain trace amounts of 4-MEI."
+      }
+    },
+    {
+      "id": 3,
+      "name": "Peanut Butter",
+      "average_price": 4.00,
+      "characteristics": ["contains peanut allergens", "gluten-free", "vegan"],
+      "nutritional_value": {
+        "energy_kcal": 588,
+        "fat_g": 50,
+        "carbohydrates_g": 20,
+        "proteins_g": 25
+      },
+      "ingredients": "Roasted peanuts, salt",
+      "brands": ["Chobani"],
+      "harmful_ingredients": ["Aflatoxins"],
+      "media": {
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/PeanutButter.jpg/500px-PeanutButter.jpg",
+        "video": "https://example.com/peanut-butter-processing.mp4",
+        "text": "Rich in healthy fats and protein. Natural source of vitamin E and magnesium. Quality control important to prevent aflatoxin contamination."
+      }
+    },
+    {
+      "id": 4,
+      "name": "Oat Cereal",
+      "average_price": 3.50,
+      "characteristics": ["may contain gluten", "vegan", "whole grain"],
+      "nutritional_value": {
+        "energy_kcal": 375,
+        "fat_g": 7,
+        "carbohydrates_g": 67,
+        "proteins_g": 13
+      },
+      "ingredients": "Whole grain oats, sugar, corn starch, salt, calcium carbonate, vitamin E",
+      "brands": ["Fritolay"],
+      "harmful_ingredients": ["BVO"],
+      "media": {
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Cheerios_with_Happy_Heart_Shapes.jpg/1200px-Cheerios_with_Happy_Heart_Shapes.jpg",
+        "video": "https://example.com/crunchy-pb-video.mp4",
+        "text": "High in fiber and whole grains. Can help lower cholesterol. May contain traces of gluten from processing."
+      }
+    },
+    {
+      "id": 5,
+      "name": "Potato Chips",
+      "average_price": 2.00,
+      "characteristics": ["gluten-free", "vegan", "high sodium"],
+      "nutritional_value": {
+        "energy_kcal": 536,
+        "fat_g": 34,
+        "carbohydrates_g": 53,
+        "proteins_g": 7
+      },
+      "ingredients": "Potatoes, sunflower oil, sea salt",
+      "brands": ["Tyrrell's", "Fritolay"],
+      "harmful_ingredients": ["Acrylamide", "4-MEI"],
+      "media": {
+        "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4jqAsLasPQ8c22gD1u24erw4TbaCmmMyg7Q&s",
+        "video": "https://example.com/chips-frying-video.mp4",
+        "text": "High temperature frying produces acrylamide. High in calories and sodium. Best consumed in moderation."
+      }
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "Danone",
+      "stores_where_sold": ["Walmart", "Target", "Kroger", "Safeway", "International supermarkets"],
+      "suppliers": ["Local dairy farms in Europe and US", "Global ingredient suppliers"],
+      "average_revenue": "25 billion USD",
+      "products_sold": ["Yogurt", "Dairy drinks", "Plant-based products", "Baby nutrition"],
+      "noticeable_logos": "Global food and beverage company specializing in dairy products",
+      "foods": ["Plain Yogurt", "Cola Soda"],
+      "harmful_ingredients": ["Acrylamide", "BHA", "4-MEI"],
+      "media": {
+        "advertisement": "https://example.com/danone-yogurt-ad.mp4",
+        "logo_photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/DANONE_LOGO_HORIZONTAL.png",
+        "map": "https://www.danone.com/"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Chobani",
+      "stores_where_sold": ["Walmart", "Target", "Whole Foods", "Major US grocery chains"],
+      "suppliers": ["New York dairy farms", "Organic ingredient suppliers"],
+      "average_revenue": "1.5 billion USD",
+      "products_sold": ["Greek yogurt", "Oat milk", "Coffee creamers", "Nut butters"],
+      "noticeable_logos": "American Greek yogurt and natural food company",
+      "foods": ["Plain Yogurt", "Peanut Butter"],
+      "harmful_ingredients": ["Aflatoxins", "BHA"],
+      "media": {
+        "advertisement": "https://example.com/menguys-ad.jpg",
+        "logo_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1oHn4Z8TnjSVwSkli4uen_pRTInEi_LVD2g&s",
+        "map": "https://www.chobani.com/"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Fritolay",
+      "stores_where_sold": ["Walmart", "Target", "7-Eleven", "Gas stations", "Vending machines worldwide"],
+      "suppliers": ["Potato farms in US", "Corn suppliers", "Vegetable oil processors"],
+      "average_revenue": "18 billion USD",
+      "products_sold": ["Potato chips", "Corn chips", "Tortilla chips", "Snack foods", "Cereal"],
+      "noticeable_logos": "Major snack food subsidiary of PepsiCo",
+      "foods": ["Potato Chips", "Oat Cereal"],
+      "harmful_ingredients": ["BVO", "Acrylamide", "4-MEI"],
+      "media": {
+        "advertisement": "https://example.com/whole-earth-ad.mp4",
+        "logo_photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fritolay_company_logo.svg/1200px-Fritolay_company_logo.svg.png",
+        "map": "https://www.fritolay.com/"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Tyrrell's",
+      "stores_where_sold": ["UK supermarkets", "Waitrose", "Whole Foods", "Specialty stores"],
+      "suppliers": ["Potato farms in Herefordshire, England"],
+      "average_revenue": "50 million GBP",
+      "products_sold": ["Hand-cooked potato chips", "Vegetable crisps", "Popcorn"],
+      "noticeable_logos": "British premium potato chip brand known for hand-cooked crisps",
+      "foods": ["Potato Chips"],
+      "harmful_ingredients": ["Acrylamide", "4-MEI"],
+      "media": {
+        "advertisement": "https://example.com/tyrrells-chips-ad.jpg",
+        "logo_photo": "https://upload.wikimedia.org/wikipedia/en/e/ef/Tyrrells_logo.png",
+        "map": "https://example.com/tyrrells-uk-map"
+      }
+    }
+  ],
+  "harmful_ingredients": [
+    {
+      "id": 1,
+      "name": "BHA",
+      "alternatives": ["Vitamin E (tocopherols)", "Rosemary extract", "Mixed tocopherols"],
+      "why_harmful": "Potential carcinogen, disrupts endocrine system, may cause allergic reactions",
+      "use_case": "Used to help with food freshness and prevent odor",
+      "effects_overconsumption": "Increased cancer risk, hormonal imbalances, liver damage in animal studies",
+      "where_produced": "Chemical synthesis plants in US, Europe, and China",
+      "specific_foods": ["Plain Yogurt"],
+      "brands": ["Danone", "Chobani"],
+      "media": {
+        "map": "https://example.com/bha-production-map",
+        "text": "Scientific research: IARC classifies as possibly carcinogenic.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg/330px-2-tert-Butyl-4-hydroxyanisole_and_3-tert-butyl-4-hydroxyanisole_2D.svg.png"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Acrylamide",
+      "alternatives": ["Lower temperature cooking methods", "Soaking potatoes before frying", "Blanching before cooking"],
+      "why_harmful": "Forms during high-heat cooking, neurotoxic and probable carcinogen",
+      "use_case": "Used as a thickening agent",
+      "effects_overconsumption": "Increased cancer risk, nerve damage, reproductive toxicity in animal studies",
+      "where_produced": "Naturally forms in starchy foods cooked above 120°C (248°F)",
+      "specific_foods": ["Potato Chips", "Cola Soda"],
+      "brands": ["Tyrrell's", "Danone", "Fritolay"],
+      "media": {
+        "map": "https://example.com/acrylamide-food-map",
+        "text": "EFSA: Forms in starchy foods above 120°C.",
+        "image": "https://healthjade.com/wp-content/uploads/2019/04/acrylamide-structure.jpg"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Aflatoxins",
+      "alternatives": ["Proper storage conditions", "Regular testing", "Quality control measures"],
+      "why_harmful": "Potent mycotoxins produced by Aspergillus molds, highly carcinogenic",
+      "use_case": "Not intentionally used",
+      "effects_overconsumption": "Liver cancer, hepatitis, immune system suppression, stunted growth in children",
+      "where_produced": "Contaminated crops in tropical and subtropical regions with high humidity",
+      "specific_foods": ["Peanut Butter"],
+      "brands": ["Chobani"],
+      "media": {
+        "map": "https://example.com/aflatoxin-hotspots-map",
+        "text": "WHO: Major concern in peanuts and corn.",
+        "image": "https://www.researchgate.net/profile/Dhanasekaran-Dharumadurai/publication/221917628/figure/fig2/AS:305130479079432@1449760183693/Structure-of-aflatoxin.png"
+      }
+    },
+    {
+      "id": 4,
+      "name": "BVO (Brominated Vegetable Oil)",
+      "alternatives": ["Glycerol ester of wood rosin", "Sucrose acetate isobutyrate", "Natural gums"],
+      "why_harmful": "Bioaccumulates in body fat, thyroid disruptor, banned in many countries",
+      "use_case": "Used to keep oil and water mixed together thoroughly",
+      "effects_overconsumption": "Bromism, memory loss, skin lesions, nerve problems, thyroid dysfunction",
+      "where_produced": "Industrial food additive facilities, primarily in US (now banned by FDA as of 2024)",
+      "specific_foods": ["Oat Cereal"],
+      "brands": ["Fritolay"],
+      "media": {
+        "map": "https://example.com/bvo-us-map",
+        "text": "FDA revoked authorization in 2024.",
+        "image": "https://prod1.waters.com/nextgen/my/en/library/application-notes/2014/determination-of-brominated-vegetable-oil-in-soft-drinks-by-upc2-ms/_jcr_content/root/sectioncontainer_575601462/par/layoutcontainer/image.coreimg.jpeg/1587602819422/720005079en-f1.jpeg"
+      }
+    },
+    {
+      "id": 5,
+      "name": "4-MEI (4-Methylimidazole)",
+      "alternatives": ["Natural caramel colors", "Annatto", "Beta-carotene", "Turmeric"],
+      "why_harmful": "Byproduct of ammonia-sulfite caramel coloring process, possible carcinogen",
+      "use_case": "Used make a synthetic caramel color",
+      "effects_overconsumption": "Lung and liver tumors in animal studies, potential carcinogen for humans",
+      "where_produced": "During Class III and IV caramel color manufacturing worldwide",
+      "specific_foods": ["Potato Chips", "Cola Soda"],
+      "brands": ["Tyrrell's", "Danone", "Fritolay"],
+      "media": {
+        "map": "https://example.com/4-mei-production-map",
+        "text": "NTP: Reasonably anticipated to be a human carcinogen.",
+        "image": "https://th.bing.com/th/id/R.24bfc521bec3d1cf6646e91ebabbdb4f?rik=6za3XzGv7wg83w&riu=http%3a%2f%2fwww.sielc.com%2fwp-content%2fuploads%2fcompounds%2f4-Methylimidazole.png&ehk=cwDfcK0CamRWIVt8AQw0UQI9w57bSJWuogegcj89l50%3d&risl=&pid=ImgRaw&r=0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "info": {
+    "name": "SnackTruth API — v1",
+    "_postman_id": "54fff871-0af5-4953-94d1-e6af34afd6bf",
+    "description": "Postman collection for the SnackTruth backend API. Uses {{baseUrl}} so it works in CI and locally.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "API Index",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/"
+          }
+        },
+        {
+          "name": "Ping",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/ping"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Brands",
+      "item": [
+        {
+          "name": "List Brands (basic)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands?sort_by=name&sort_order=asc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Brands (search, relevance, highlight)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands?q=yogurt&highlight=1&sort_by=relevance&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Brands (has harmful, sort by harmful_count)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands?has_harmful=1&sort_by=harmful_count&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "Get Brand by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands/175"
+          }
+        },
+        {
+          "name": "Get Brand by Name",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands/Yoplait"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foods",
+      "item": [
+        {
+          "name": "List Foods (basic)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods?page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Foods (search, relevance, highlight)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods?q=pretzel&highlight=1&sort_by=relevance&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Foods (by brand, brand_id=175)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods?brand_id=175&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Foods (has harmful, sort by harmful_count)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods?has_harmful=1&sort_by=harmful_count&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "Get Food by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ingredients",
+      "item": [
+        {
+          "name": "List Ingredients (basic)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/ingredients?page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Ingredients (search, relevance, highlight)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/ingredients?q=sugar&highlight=1&sort_by=relevance&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "List Ingredients (used_in_foods, sort by food_count)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/ingredients?used_in_foods=1&sort_by=food_count&sort_order=desc&page=1&page_size=24"
+          }
+        },
+        {
+          "name": "Get Ingredient by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/ingredients/42"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Search",
+      "item": [
+        {
+          "name": "Global Search (foods, brands, ingredients)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/search?q=yogurt&highlight=1&page_size=10"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Diagnostics",
+      "item": [
+        {
+          "name": "Diag (DB + counts)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/diag"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Images & Ingest",
+      "item": [
+        {
+          "name": "Images Enrich (all types)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"limit\": 5\n}"
+            },
+            "url": "{{baseUrl}}/api/images/enrich"
+          }
+        },
+        {
+          "name": "Images Enrich (brands only)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"type\": \"brand\",\n  \"limit\": 10\n}"
+            },
+            "url": "{{baseUrl}}/api/images/enrich"
+          }
+        },
+        {
+          "name": "OFF Ingest Foods (simple)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"q\": \"cereal\",\n  \"page_size\": 5,\n  \"pages\": 1\n}"
+            },
+            "url": "{{baseUrl}}/api/off/foods"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Examples",
+      "item": [
+        {
+          "name": "Example: Brand object by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/brands/175"
+          }
+        },
+        {
+          "name": "Example: First page of foods (with relevance search)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/foods?q=snack&sort_by=relevance&sort_order=desc&page=1&page_size=5"
+          }
+        },
+        {
+          "name": "Example: Global search 'yogurt'",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/search?q=yogurt&highlight=1&page_size=5"
+          }
+        }
+      ]
+    }
+  ]
+}

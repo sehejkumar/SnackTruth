@@ -1,0 +1,4893 @@
+[
+  {
+    "id": 2150110,
+    "name": "ZERO-CALORIE SWEETENER WITH ASPARTAME AND ACESULFAME POTASSIUM",
+    "brand_name": "Target Stores",
+    "upc": "085239087596",
+    "category": "Granulated, Brown & Powdered Sugar",
+    "ingredients": "DEXTROSE WITH MALTODEXTRIN, ASPARTAME, ACESULFAME POTASSIUM.",
+    "harmful_ingredients": [
+      "Acesulfame potassium",
+      "Aspartame (Equal, AminoSweet)",
+      "Dextrose"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 PACKET",
+      "grams": 1.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 0,
+      "sugarsG": 1.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2567314,
+    "name": "Active water",
+    "brand_name": "Reine River Studio",
+    "upc": "0068274311635",
+    "category": "Water",
+    "ingredients": "PURIFIED WATER, POTASSIUM GLUCONATE, PHOSPHORIC ACID (TO PRESERVE FRESHNESS), MONK FRUIT EXTRACT, NATURAL FLAVORS",
+    "harmful_ingredients": [
+      "Monk fruit extract"
+    ],
+    "foodAttributes": [
+      2,
+      3,
+      9,
+      10,
+      11
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 bottle (591mL)",
+      "grams": 591.0,
+      "unit": "MLT"
+    },
+    "nutritionalValue": {
+      "energyKcal": 17.7,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 5.02,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/006/827/431/1635/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2652700,
+    "name": "RxSugar",
+    "brand_name": "RxSugar",
+    "upc": "850009173058",
+    "category": "Granulated, Brown & Powdered Sugar",
+    "ingredients": "ALLULOSE",
+    "harmful_ingredients": [
+      "Allulose"
+    ],
+    "foodAttributes": [
+      9,
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Packet",
+      "grams": 10.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 10.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/085/000/917/3058/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2153387,
+    "name": "Pasta de Achiote",
+    "brand_name": "Goya",
+    "upc": "041331038508",
+    "category": "Seasoning Mixes, Salts, Marinades & Tenderizers",
+    "ingredients": "WATER, CORN FLOUR, ANNATTO, SALT, ACETIC ACID, SPICES, ANNATTO EXTRACT, SODIUM BENZOATE AND POTASSIUM SORBATE AS PRESERVATIVES.",
+    "harmful_ingredients": [
+      "Annatto",
+      "Salt",
+      "Sodium benzoate (benzoic acid)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.125 OF CONTENT",
+      "grams": 12.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 170,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.996,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/004/133/103/8508/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2670840,
+    "name": "ANNATTO SEED SEASONING, ANNATTO SEED",
+    "brand_name": "La Perla Spice Co. Inc.",
+    "upc": "718134000109",
+    "category": "Seasoning Mixes, Salts, Marinades & Tenderizers",
+    "ingredients": "ANNATTO SEED, CORN MEAL. SALT, GARLIC, SPICES, CRUSHED CHILIES, VINEGAR, WATER, SODIUM BENZOATE AS A PRESERVATIVE, FD& C RED #40",
+    "harmful_ingredients": [
+      "Annatto",
+      "Salt",
+      "Sodium benzoate (benzoic acid)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "",
+      "grams": 100.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 200,
+      "fatG": 1.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 782,
+      "carbohydratesG": 45.0,
+      "fiberG": 5.0,
+      "sugarsG": 1.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2029312,
+    "name": "Knorr, sazon, seasoning with coriander & annatto",
+    "brand_name": "Knorr,  Unilever",
+    "upc": "048001432062",
+    "category": "Condiments, Groceries",
+    "ingredients": "MONOSODIUM GLUTAMATE, IODIZED SALT (SALT, POTASSIUM IODIDE), SPICES, GARLIC POWDER, MALTODEXTRIN (CORN), YELLOW 5, SUNFLOWER OIL, SILICON DIOXIDE (PREVENTS CAKING), ONION POWDER, ANNATTO EXTRACT AND ANNATTO (FOR COLOR), RED 40.",
+    "harmful_ingredients": [
+      "Annatto",
+      "Salt"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 tsp (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 135,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2383813,
+    "name": "Fruit cocktail",
+    "brand_name": "Food Lion",
+    "upc": "035826111319",
+    "category": "Canned Fruit",
+    "ingredients": "DICED PEACHES, WATER, DICED PEARS, GRAPES, PINEAPPLE SECTORS, HALVED CHERRIES ARTIFICIALLY COLORED RED WITH CARMINE, SUCRALOSE.",
+    "harmful_ingredients": [
+      "Carmine (cochineal)",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/2 cup",
+      "grams": 122.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 45.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 11.0,
+      "fiberG": 0.976,
+      "sugarsG": 9.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/003/582/611/1319/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2065845,
+    "name": "Fruit Cocktail In Artificially Sweetened Water",
+    "brand_name": "Hy-Top",
+    "upc": "050700000602",
+    "category": "Plant-based foods and beverages, Plant-based foods, Canned foods, Fruits and vegetables based foods, Canned plant-based foods, Fruits based foods, Canned fruits",
+    "ingredients": "DICED PEACHES, WATER, DICED PEARS, GRAPES, PINEAPPLE SEGMENTS, HALVED CHERRIES ARTIFICIALLY COLORED RED WITH CARMINE, SUCRALOSE.",
+    "harmful_ingredients": [
+      "Carmine (cochineal)",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.5 cup (122 g)",
+      "grams": "122",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 45.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 4.88,
+      "carbohydratesG": 10.0,
+      "fiberG": 1.95,
+      "sugarsG": 7.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2560370,
+    "name": "Simply tomato ketchup bottle",
+    "brand_name": "Heinz",
+    "upc": "0013000626095",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup, Groceries",
+    "ingredients": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, CANE SUGAR, SALT, ONION POWDER, SPICE, NATURAL FLAVORING",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Tbsp (17 g)",
+      "grams": "17",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 170,
+      "carbohydratesG": 4.0,
+      "fiberG": 0.0,
+      "sugarsG": 4.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/001/300/062/6095/front_en.14.400.jpg"
+    }
+  },
+  {
+    "id": 2375159,
+    "name": "Zero calorie sweetener",
+    "brand_name": "Associated Wholesale Grocers, Inc.",
+    "upc": "070038363231",
+    "category": "Sweeteners, Sugars",
+    "ingredients": "DEXTROSE WITH MALTODEXTRIN, ASPARTAME, ACESULFAME POTASSIUM.",
+    "harmful_ingredients": [
+      "Acesulfame potassium",
+      "Aspartame (Equal, AminoSweet)",
+      "Dextrose"
+    ],
+    "foodAttributes": [
+      2,
+      3,
+      4,
+      6,
+      11
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 PACKET (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 1.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2654922,
+    "name": "ENRICHED BLEACHED WHEAT FLOUR",
+    "brand_name": "GS1 Mexico",
+    "upc": "613522021073",
+    "category": "Flours & Corn Meal",
+    "ingredients": "ENRICHED WHEAT FLOUR BLEACHED (WHEAT FLOUR, NIACIN, IRON, THIAMIN, RIBOFLAVIN, FOLATE). AZODICARBONAMIDE AND ACID ASCORBIC AS DOUGH CONDITIONERS.",
+    "harmful_ingredients": [
+      "Azodicarbonamide"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 cup",
+      "grams": 30.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 99.9,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 22.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2078169,
+    "name": "Pan Sobao Sweet Bread",
+    "brand_name": "Cidrines",
+    "upc": "013421001204",
+    "category": "undefined",
+    "ingredients": "ENRICHED WHEAT FLOUR, (BLEACHED FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CALCIUM SULFATE, ASCORBIC ACID ADDED AS A DOUGH CONDITIONER, ENZYMES, WATER, SALT, DEXTROSE, WHEAT FLOUR, SOYBEAN OIL, DATEM, L-CYSTEINE, ASCORBIC ACID, AZODICARBONAMIDE (ADA), ENZYME, DOUGH CONDITIONER (FLOUR, 2% OR LESS OF: AZODICARBONAMIDE (ADA), ASCORBIC ACID, LCYSTEINE, ENZYMES, SOYBEAN OIL), YEAST.",
+    "harmful_ingredients": [
+      "Azodicarbonamide",
+      "Dextrose",
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      "en:soybeans",
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 serving (56 g)",
+      "grams": "56",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 240,
+      "fatG": 2.5,
+      "saturatedFatG": 0.498,
+      "transFatG": 0.0,
+      "cholesterolMg": 1.12,
+      "sodiumMg": 290,
+      "carbohydratesG": 47.0,
+      "fiberG": 1.01,
+      "sugarsG": 9.0,
+      "proteinsG": 7.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/001/342/100/1204/front_en.20.400.jpg"
+    }
+  },
+  {
+    "id": 2091089,
+    "name": "The Authentic Puertorican Bread",
+    "brand_name": "Pasteleria Cidrines, Inc.",
+    "upc": "013421003055",
+    "category": "Plant-based foods and beverages, Plant-based foods, Cereals and potatoes, Breads",
+    "ingredients": "ENRICHED BLEACHED FLOUR (BLEACHED FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR, SALT, LARD (BHA, PROPYL GALLATE, CITRIC ACID ADDED TO IMPROVE STABILITY). TALENTO (SOY, WHEAT) (WHEAT FLOUR, DATEM, ASCORBIC ACID, ENZYMES, SOYBEAN OIL, L-CYSTEINE, POTASSIUM SORBATE, AZODICARBONAMIDE), YEAST (YEAST, STARCH, ASCORBIC ACID), DOUGH CONDITIONER (SOY, WHEAT), (FLOUR, 2% OR LESS OF: AZODICARBONAMIDE (ADA), ASCORBIC ACID, L-CYSTEINE, ENZYMES, SOYBEAN OIL).",
+    "harmful_ingredients": [
+      "Azodicarbonamide",
+      "Propyl gallate",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:soybeans",
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 ONZ (57 g)",
+      "grams": "57",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 130,
+      "fatG": 0.998,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 250,
+      "carbohydratesG": 27.0,
+      "fiberG": 1.03,
+      "sugarsG": 2.0,
+      "proteinsG": 3.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1925442,
+    "name": "Plain pita chips",
+    "brand_name": "Sajouna",
+    "upc": "853712003605",
+    "category": "Snacks",
+    "ingredients": "WHEAT FLOUR (NIACIN, BENZOYL PEROXIDE, IRON, POTASSIUM BROMATE, ASCORBIC ACID, ALPHA AMYLASE, THIAMINE MONONITRATE, AZODICARBONAMIDE, RIBOFLAVIN, FOLIC ACID), VEGETABLE OIL, WATER, SUGAR, YEAST, SALT.",
+    "harmful_ingredients": [
+      "Azodicarbonamide",
+      "Potassium bromate",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2/3 cup (28 g)",
+      "grams": "28",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 150,
+      "fatG": 10.0,
+      "saturatedFatG": 2.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 7.0,
+      "carbohydratesG": 13.0,
+      "fiberG": 1.01,
+      "sugarsG": 1.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2066759,
+    "name": "Fresh Pork Sausage",
+    "brand_name": "Kirby & Holloway Provision",
+    "upc": "077011312538",
+    "category": "Meats and their products, Meats, Prepared meats, Sausages",
+    "ingredients": "PORK, WATER, SALT, DEXTROSE, SPICES, MONOSODIUM GLUTAMATE, FLAVORING, BUTYLATED HYDROXYANISOLE, CITRIC ACID, AND PROPYL GALLATE.",
+    "harmful_ingredients": [
+      "Butylated hydroxyanisole (bha)",
+      "Dextrose",
+      "Propyl gallate",
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 LINK COOKED (70 g)",
+      "grams": "70",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 200,
+      "fatG": 19.0,
+      "saturatedFatG": 7.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 49.7,
+      "sodiumMg": 460,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 10.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "high",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2156263,
+    "name": "PINK JIMMIES SPRINKLES",
+    "brand_name": "Wilton Industries Inc.",
+    "upc": "070896029904",
+    "category": "Baking Decorations & Dessert Toppings",
+    "ingredients": "SUGAR, CORN STARCH, PALM OIL, DEXTRIN, SOY LECITHIN, CARNAUBA WAX, CONFECTIONER'S GLAZE, RED 3, BUTYLATED HYDROXYTOLUENE.",
+    "harmful_ingredients": [
+      "Butylated hydroxytoluene (bht)",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tsp",
+      "grams": 4.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 0.5,
+      "saturatedFatG": 0.5,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 3.0,
+      "fiberG": 0,
+      "sugarsG": 2.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1961320,
+    "name": "Key lime almonds",
+    "brand_name": "GNS Foods, Inc.",
+    "upc": "020022053051",
+    "category": "Snacks",
+    "ingredients": "ALMONDS, SUGAR, BUTTER (CREAM AND NATURAL FLAVORINGS), KEY LIME [NATURAL AND ARTIFICIAL FLAVOR, BUTYLATED HYDROXYTOLUENE], LACTIC ACID POWDER, SALT, WATER.",
+    "harmful_ingredients": [
+      "Butylated hydroxytoluene (bht)",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9,
+      "en:nuts"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 cup (32 g)",
+      "grams": "32",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 180,
+      "fatG": 14.0,
+      "saturatedFatG": 1.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.12,
+      "sodiumMg": 5.12,
+      "carbohydratesG": 11.0,
+      "fiberG": 3.01,
+      "sugarsG": 6.0,
+      "proteinsG": 5.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "moderate",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1878166,
+    "name": "Soda",
+    "brand_name": "Goya,  Goya Foods  Inc.",
+    "upc": "041331039864",
+    "category": "Beverages, Carbonated drinks, Sodas",
+    "ingredients": "CARBONATED WATER, HIGH FRUCTOSE CORN SYRUP, NATURAL AND ARTIFICIAL FLAVORS, CITRIC ACID, GLYCEROL ESTERS OF WOOD ROSIN, FD&C RED #40 (COLOR), BUTYLATED HYDROXYTOLUENE (ANTIOXIDANT).",
+    "harmful_ingredients": [
+      "Butylated hydroxytoluene (bht)",
+      "Corn Syrup",
+      "Fructose"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "12 OZA (355 ml)",
+      "grams": "355",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 170,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 28.4,
+      "carbohydratesG": 42.0,
+      "fiberG": 0.0,
+      "sugarsG": 41.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/004/133/103/9864/front_en.5.400.jpg"
+    }
+  },
+  {
+    "id": 2158709,
+    "name": "PEARLIZED JIMMIES SPRING SPRINKLES",
+    "brand_name": "Wilton Industries Inc.",
+    "upc": "070896380685",
+    "category": "Baking Decorations & Dessert Toppings",
+    "ingredients": "SUGAR, CORN STARCH, PALM OIL, DEXTRIN, SOY LECITHIN, CARNAUBA WAX, CONFECTIONER'S GLAZE, TITANIUM DIOXIDE (COLOR), YELLOW 5 LAKE, RED 3, BLUE I LAKE, BUTYLATED HYDROXYTOLUENE.",
+    "harmful_ingredients": [
+      "Butylated hydroxytoluene (bht)",
+      "Sugar (sucrose)",
+      "Titanium dioxide"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tsp",
+      "grams": 4.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 0.5,
+      "saturatedFatG": 0.5,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 3.0,
+      "fiberG": 0,
+      "sugarsG": 2.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1953190,
+    "name": "Sprinkles jimmies",
+    "brand_name": "Wilton Industries Inc.",
+    "upc": "070896653680",
+    "category": "Baking decorations",
+    "ingredients": "SUGAR, CORN STARCH, PALM OIL, DEXTRIN, SOY LECITHIN, CARNAUBA WAX, CONFECTIONER'S GLAZE, BUTYLATED HYDROXYTOLUENE, FD&C BLUE #1 LAKE, FD&C YELLOW #5 LAKE, FD&C RED #3.",
+    "harmful_ingredients": [
+      "Butylated hydroxytoluene (bht)",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:soybeans"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tsp (4 g)",
+      "grams": "4",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 0.5,
+      "saturatedFatG": 0.5,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 3.0,
+      "fiberG": 0,
+      "sugarsG": 2.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2059033,
+    "name": "Caramel Colored Chicken Breast",
+    "brand_name": "Tropical Cheese Industries Inc",
+    "upc": "027568060871",
+    "category": "undefined",
+    "ingredients": "CHICKEN, WATER, SALT, POTASSIUM LACTATE, SUGAR, CHICKEN FLAVOR (CHICKEN, SALT, FLAVORING), SODIUM PHOSPHATES, SODIUM DIACETATE, SODIUM ERYTHORBATE, SODIUM NITRITE, COATED WITH: CARAMEL COLOR, SUNFLOWER OIL, NATURAL FLAVOR.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:chicken"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "28.000000000000004g",
+      "grams": 28,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 30.0,
+      "fatG": 0.501,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 15.1,
+      "sodiumMg": 280,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 5.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2038056,
+    "name": "Premium Homestyle Roast Beef",
+    "brand_name": "Dietz & Watson",
+    "upc": "031506324093",
+    "category": "undefined",
+    "ingredients": "BEEF, WATER, CONTAINS LESS THAN 1.5% OF SEA SALT, POTASSIUM LACTATE, SODIUM PHOSPHATE, BEEF STOCK, GARLIC POWDER, ONION POWDER, SPICE EXTRACTS. COATED WITH DEXTROSE, ONION, GARLIC, CARAMEL COLOR, SPICES, SEA SALT, SODIUM PHOSPHATE, LEMON OIL.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Salt",
+      "Sea salt"
+    ],
+    "foodAttributes": [
+      9,
+      "en:beef"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "56.699g",
+      "grams": 56.699,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 59.9,
+      "fatG": 1.5,
+      "saturatedFatG": 0.498,
+      "transFatG": 0.0,
+      "cholesterolMg": 30.2,
+      "sodiumMg": 280,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 12.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "b",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "moderate",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1859541,
+    "name": "Arrabiatta",
+    "brand_name": "Carmine's",
+    "upc": "894710001033",
+    "category": "Condiments, Sauces, Groceries",
+    "ingredients": "SAN MARZANO IMPORTED ITALIAN TOMATOES, IMPORTED ITALIAN OLIVE OIL, FRESH ONIONS, FRESH GARLIC, SALT, FRESH BASIL, CRUSHED RED PEPPER, CAYENNE PEPPER, SPICES. ",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.5 cup (123 g)",
+      "grams": "123",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 60.3,
+      "fatG": 3.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 271,
+      "carbohydratesG": 5.01,
+      "fiberG": 0.984,
+      "sugarsG": 3.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "b",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2604764,
+    "name": "HOMEMADE CLASSIC ITALIAN FRA DIAVOLO SAUCE",
+    "brand_name": "carmines broadway feast inc",
+    "upc": "0850017990029",
+    "category": "Prepared Pasta & Pizza Sauces",
+    "ingredients": "ITALIAN TOMATOES, CLAM JUICE, WHITE WINE, OLIVE OIL BLEND (CANOLA OIL AND VIRGIN OLIVE OIL), GARLIC, PARSLEY, BASIL, SALT, OREGANO, RED PEPPER, BLACK PEPPER, BAY LEAVES",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "4 oz (113g)",
+      "grams": 113.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 70.1,
+      "fatG": 4.5,
+      "saturatedFatG": 0.497,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 330,
+      "carbohydratesG": 5.0,
+      "fiberG": 2.03,
+      "sugarsG": 2.99,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2112959,
+    "name": "Gourmet Fresh Heavy Whipping Cream",
+    "brand_name": "Prairie Farms Dairy, Inc.",
+    "upc": "072730273245",
+    "category": "Dairies, Creams",
+    "ingredients": "CREAM AND CARRAGEENAN.",
+    "harmful_ingredients": [
+      "Carrageenan"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Tbsp (15 ml)",
+      "grams": "15",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 45.0,
+      "fatG": 5.0,
+      "saturatedFatG": 3.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 20.0,
+      "sodiumMg": 4.95,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/007/273/027/3245/front_en.4.400.jpg"
+    }
+  },
+  {
+    "id": 1896618,
+    "name": "Heavy Whipping Cream",
+    "brand_name": "Promised Land Dairy",
+    "upc": "763528360048",
+    "category": "Dairies, Creams",
+    "ingredients": "CREAM, CARRAGEENAN.",
+    "harmful_ingredients": [
+      "Carrageenan"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Tbsp (15 ml)",
+      "grams": "15",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 60.0,
+      "fatG": 6.0,
+      "saturatedFatG": 4.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 20.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2412813,
+    "name": "CASEIN PROTEIN 25 G MICELLAR CASEIN POWDER, CHOCOLATE, CHOCOLATE",
+    "brand_name": "eSupplements, LLC",
+    "upc": "810014670072",
+    "category": "Energy, Protein & Muscle Recovery Drinks",
+    "ingredients": "MICELLAR CASEIN (CASEIN PROTEIN, SUNFLOWER LECITHIN), COCOA POWDER, NATURAL & ARTIFICIAL FLAVORS, SODIUM CHLORIDE, SUCRALOSE.",
+    "harmful_ingredients": [
+      "Casein (sodium caseinate)",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/3 c",
+      "grams": 35.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 120,
+      "fatG": 0.5,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 20.0,
+      "sodiumMg": 190,
+      "carbohydratesG": 3.0,
+      "fiberG": 1.02,
+      "sugarsG": 1.0,
+      "proteinsG": 25.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2412809,
+    "name": "Dextrose",
+    "brand_name": "Now",
+    "upc": "702669937351",
+    "category": "Energy, Protein & Muscle Recovery Drinks",
+    "ingredients": "DEXTROSE.",
+    "harmful_ingredients": [
+      "Dextrose"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Tbsp (20 g)",
+      "grams": "20",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 70.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 18.0,
+      "fiberG": 0.0,
+      "sugarsG": 18.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2176797,
+    "name": "barbeque seasoned pork chops",
+    "brand_name": "Hormel",
+    "upc": "037600891691",
+    "category": "Other Meats",
+    "ingredients": "PORK CHOP PORK, PORK BROTH, DRIED VINEGAR, CULTURED DEXTROSE, SEASONING [YEAST EXTRACT, CITRUS EXTRACT, SALT, FLAVORING, SMOKY BROWN SUGAR GLAZE WATER, SUGAR, CORN SYRUP, BROWN SUGAR, MODIFIED CORN STARCH, NATURAL BACON FLAVOR YEAST EXTRACT WITH NATURAL FLAVOR, SALT, BACON FAT, NATURAL SMOKE FLAVORING), DISTILLED VINEGAR, SALT, RED CHILI PEPPER PUREE, DEHYDRATED ANCHO CHILI PEPPER, MOLASSES, NATURAL FLAVOR, DEHYDRATED GARLIC, DEHYDRATED ONION, NATURAL SMOKE FLAVOR, SPICE, CORN OIL, TAMARIND), BACON TOPPING (CURED WITH, WATER, SALT, SUGAR, SODIUM ERYTHORBATE, SODIUM NITRITE. MAY ALSO CONTAIN SMOKE FLAVORING, DEXTROSE, BROWN SUGAR, SODIUM PHOSPHATE, POTASSIUM CHLORIDE, SODIUM DIACETATE, FLAVORING, HONEY). +++SEASONING INGREDIENTS: SUGAR, SALT, SPICES, CULTURED DEXTROSE, PAPRIKA, DEXTROSE, MALTODEXTRIN, GARLIC POWDER, TAMARIND EXTRACT (CONTAINS CORN SYRUP, PRUNE JUICE CONCENTRATE, EXTRACT OF TAMARIND, WATER, TARTARIC ACID, CARAMEL COLOR, CITRIC ACID, MOLASSES), NATURAL FLAVORING.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Dextrose",
+      "Potassium chloride (potassium salt)",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 pork chop with 1/2 sauce packet and 1/2 topping packet",
+      "grams": 181.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 281,
+      "fatG": 11.0,
+      "saturatedFatG": 4.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 99.6,
+      "sodiumMg": 1150.0,
+      "carbohydratesG": 15.0,
+      "fiberG": 0.0,
+      "sugarsG": 9.99,
+      "proteinsG": 31.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1923842,
+    "name": "Rub, Sriracha Pepper",
+    "brand_name": "Kinder's",
+    "upc": "755795375269",
+    "category": "Condiments",
+    "ingredients": "SEA SALT, ONIONS, SPICES, DEXTROSE, RAW SUGAR, VINEGAR POWDER (DEXTROSE), CITRIC ACID, NATURAL FLAVORS.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Salt",
+      "Sea salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.25 tsp (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 5.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 45.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1849771,
+    "name": "Organic Microwave Popcorn",
+    "brand_name": "Wild Harvest",
+    "upc": "011535501047",
+    "category": "unknown",
+    "ingredients": "ORGANIC POPCORN, ORGANIC PALM OIL, SALT, ORGANIC BUTTER FLAVOR (DIACETYL FREE) ORGANIC ANNATTO (COLOR).",
+    "harmful_ingredients": [
+      "Annatto",
+      "Diacetyl",
+      "Salt"
+    ],
+    "foodAttributes": [
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "33g",
+      "grams": "33",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 150,
+      "fatG": 5.0,
+      "saturatedFatG": 2.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 280,
+      "carbohydratesG": 23.0,
+      "fiberG": 5.02,
+      "sugarsG": 0.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2679183,
+    "name": "Organic Popcorn Organic Butter Flavor",
+    "brand_name": "Field Day Organic,United Natural Foods  Inc., Field Day",
+    "upc": "042563602680",
+    "category": "Snacks, Popcorn",
+    "ingredients": "ORGANIC WHOLE GRAIN YELLOW POPCORN, ORGANIC PALM OIL, SALT, ORGANIC BUTTER FLAVOR (NO ADDED DIACETYL FLAVORINGS).",
+    "harmful_ingredients": [
+      "Diacetyl",
+      "Salt"
+    ],
+    "foodAttributes": [
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.333 BAG, UNPOPPED MAKES ABOUT 3 CUPS POPPED, SERVINGS PER BAG ABOUT 3 (33 g)",
+      "grams": "33",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 140,
+      "fatG": 5.0,
+      "saturatedFatG": 2.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 300,
+      "carbohydratesG": 21.0,
+      "fiberG": 3.99,
+      "sugarsG": 1.0,
+      "proteinsG": 3.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "high",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/004/256/360/2680/front_en.5.400.jpg"
+    }
+  },
+  {
+    "id": 1996591,
+    "name": "Saltine crackers pampa",
+    "brand_name": "Transnational Foods, Inc.",
+    "upc": "876941008982",
+    "category": "Crackers & Biscotti",
+    "ingredients": "WHEAT FLOUR, PALM OIL, SALT, SUGAR, AMMONIUM BICARBONATE, YEAST, GLYCEROL MONOSTEARATE, DIACETYL TARTARIC ACID ESTERS OF MONO- AND DIGLYCERIDES, SODIUM BICARBONATE, SODIUM METABISULFITE, PROTEASE.",
+    "harmful_ingredients": [
+      "Diacetyl",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "10 Crackers",
+      "grams": 30.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 140,
+      "fatG": 4.0,
+      "saturatedFatG": 3.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 180,
+      "carbohydratesG": 22.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.999,
+      "proteinsG": 3.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/087/694/100/8982/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2593223,
+    "name": "Ginkgo Biloba Tea",
+    "brand_name": "Buddha Teas",
+    "upc": "819005011467",
+    "category": "Tea Bags",
+    "ingredients": "ORGANIC GINKGO BILOBA LEAF.",
+    "harmful_ingredients": [
+      "Ginkgo biloba"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tea bag",
+      "grams": 1.5,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/081/900/501/1467/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2642729,
+    "name": "Organic green tea",
+    "brand_name": "Harney & Sons Tea Corp.",
+    "upc": "636046700262",
+    "category": "Iced & Bottle Tea",
+    "ingredients": "ORGANIC BREWED INFUSION (WATER, ORG. CANE SUGAR*, ORG. GREEN TEA*, ORG. GINKGO, ORG. LEMONGRASS, ORG. CITRUS FLAVOR), ASCORBIC ACID, CITRIC ACID, SODIUM CITRATE.",
+    "harmful_ingredients": [
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Bottle",
+      "grams": 480.0,
+      "unit": "MLT"
+    },
+    "nutritionalValue": {
+      "energyKcal": 38.4,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 24.0,
+      "carbohydratesG": 11.0,
+      "fiberG": 0,
+      "sugarsG": 9.98,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/063/604/670/0262/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 1064289,
+    "name": "Skin Vitality Mandarin, Gingko Biloba, Guarana Skin Nourishing Juice Based Drink, Skin Vitality",
+    "brand_name": "AMC JUICES S.L.",
+    "upc": "8410171005773",
+    "category": "Beverages and beverages preparations, Beverages",
+    "ingredients": "WATER, JUICE AND FRUIT PUREES 10% (MANDARIN, MANGO, PERSIMMON), AGAVE SYRUP, COLLAGEN, ORANGE FIBRE, POMEGRANATE CONCENTRATE, F&V MACROANTIOXIDANTS (NATURAL ORANGE EXTRACT), HYALURONIC ACID, HERBAL EXTRACTS: GUARANA, VANILLA AND GINKGO BILOBA, MELON EXTRACT, VITAMINS C, B6, B12, PANTOTHENIC ACID, MANGANESE SALT, COLOUR: BETA-CAROTENE, SWEETENER: STEVIOL GLYCOSIDES, STABILISER: FRUIT PECTIN, ACIDITY REGULATOR: CITRIC ACID, NATURAL FLAVOURINGS.",
+    "harmful_ingredients": [
+      "Ginkgo biloba",
+      "Guarana",
+      "Salt"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 BOTTLE (250 ml)",
+      "grams": "250",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 77.5,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 15.0,
+      "fiberG": 2.0,
+      "sugarsG": 13.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1945736,
+    "name": "Kombucha",
+    "brand_name": "Tapuat, LLC",
+    "upc": "859514007056",
+    "category": "Beverages",
+    "ingredients": "ORGANIC FAIR TRADE ROOIBOS KOMBUCHA, ORGANIC GINKGO BILOBA, ORGANIC ELEUTHERO, ORGANIC HIBISCUS, ORGANIC GOTU KOLA, ORGANIC FLAVOR.",
+    "harmful_ingredients": [
+      "Ginkgo biloba"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "8 ONZ (227 g)",
+      "grams": "227",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 45.4,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 10.0,
+      "fiberG": 0.0,
+      "sugarsG": 8.99,
+      "proteinsG": 0.999
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1912545,
+    "name": "Guarana antarctica",
+    "brand_name": "Antarctica",
+    "upc": "678963100206",
+    "category": "Boissons, Boissons gazeuses, Sodas",
+    "ingredients": "CARBONATED WATER, SUGAR, CITRIC ACID, NATURAL FLAVOR, PRESERVATIVES (SODIUM BENZOATE, POTASSIUM SORBATE), GUARANA EXTRACT, CARAMEL COLOR.",
+    "harmful_ingredients": [
+      "Guarana",
+      "Sodium benzoate (benzoic acid)",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 can (355 ml)",
+      "grams": "355",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 140,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 21.0,
+      "carbohydratesG": 36.0,
+      "fiberG": 0,
+      "sugarsG": 36.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/067/896/310/0206/front_en.19.400.jpg"
+    }
+  },
+  {
+    "id": 2373657,
+    "name": "ACAI CHUNKS WITH GUARANA, GUARANA",
+    "brand_name": "Wegmans Food Markets, Inc. ",
+    "upc": "07789052976",
+    "category": "Frozen Breakfast Sandwiches, Biscuits & Meals",
+    "ingredients": "ORGANIC ACA PUREE (WATER, ORGANIC ACA), CITRIC ACID (ADDED TO PRESERVE COLOR), ORGANIC GUARANA SEED (CONTAINS CAFFEINE).",
+    "harmful_ingredients": [
+      "Caffeine",
+      "Guarana"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cup",
+      "grams": 140.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 99.4,
+      "fatG": 7.0,
+      "saturatedFatG": 0.994,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 35.0,
+      "carbohydratesG": 7.0,
+      "fiberG": 7.0,
+      "sugarsG": 0.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2655081,
+    "name": "SCOOPABLE ACAI WITH GUARANA, GUARANA",
+    "brand_name": "Multicom Publishing Incorporated",
+    "upc": "753182613567",
+    "category": "Frozen Fruit & Fruit Juice Concentrates",
+    "ingredients": "ORGANIC AA PULP, WATER, ORGANIC CANE SUGAR, ORGANIC GUARANA EXTRACT, ORGANIC CLARIFIED AAI, SUNFLOWER LECITHIN, LOCUST BEAN GUM, GUAR GUM, ORANGE FIBER, CITRIC ACID.",
+    "harmful_ingredients": [
+      "Guarana",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2/3 cup",
+      "grams": 130.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 140,
+      "fatG": 5.0,
+      "saturatedFatG": 1.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 5.2,
+      "carbohydratesG": 22.0,
+      "fiberG": 2.99,
+      "sugarsG": 18.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1957805,
+    "name": "Guarana zero",
+    "brand_name": "BAWLS Acquisition LLC",
+    "upc": "637910000044",
+    "category": "Beverages, Waters",
+    "ingredients": "CARBONATED WATER, CITRIC ACID, POTASSIUM BENZOATE (AS PRESERVATIVE), NATURAL AND ARTIFICIAL FLAVOR, CAFFEINE, SUCRALOSE AND ACESULFAME POTASSIUM.",
+    "harmful_ingredients": [
+      "Acesulfame potassium",
+      "Caffeine",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "8 OZA (237 ml)",
+      "grams": "237",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2632572,
+    "name": "Premium Guar Gum",
+    "brand_name": "Bob's Red Mill",
+    "upc": "039978005540",
+    "category": "undefined",
+    "ingredients": "GUAR GUM.",
+    "harmful_ingredients": [],
+    "foodAttributes": [
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "10g",
+      "grams": "10",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 30.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 2.0,
+      "carbohydratesG": 9.0,
+      "fiberG": 9.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2069117,
+    "name": "No High Fructose Corn Syrup",
+    "brand_name": "Maeday",
+    "upc": "864465000032",
+    "category": "Sweeteners, Syrups, Simple syrups",
+    "ingredients": "RAW HONEY, SUGAR, MUSTARD, BALSAMIC VINEGAR, APPLE CIDER VINEGAR, WORCESTERSHIRE, SPICE.",
+    "harmful_ingredients": [
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:mustard"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Tbsp (37 g)",
+      "grams": "37",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 89.9,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 120,
+      "carbohydratesG": 21.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.999,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2289652,
+    "name": "No High Fructose Corn Syrup",
+    "brand_name": "Maeday",
+    "upc": "864465000001",
+    "category": "Sweeteners, Syrups, Simple syrups",
+    "ingredients": "SUGAR, LIGHT BROWN SUGAR (SUGAR, MOLASSES), TOMATO PASTE (TOMATOES), GARLIC, ONIONS, SALT, WATER, STARCH, RED WINE VINEGAR, MUSTARD (MUSTARD SEED, MUSTARD BRAN, TURMERIC), LEMON JUICE (CONCENTRATE, WATER), WHITE VINEGAR, 100% CARAMEL COLORING (CLASS 1), NATURAL HICKORY SMOKE CONCENTRATE.",
+    "harmful_ingredients": [
+      "Caramel coloring",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      "en:mustard",
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Tbsp (30 ml)",
+      "grams": "30",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 50.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 370,
+      "carbohydratesG": 13.0,
+      "fiberG": 0.0,
+      "sugarsG": 12.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2746933,
+    "name": "100% Natural Tomato Ketchup",
+    "brand_name": "Hunts, Hunt's",
+    "upc": "00027000002728",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup, Tomato Ketchup",
+    "ingredients": "Tomato Concentrate Made From Vine Ripened Tomatoes, Cane Sugar, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Garlic Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      10,
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbsp (17g)_x000D_",
+      "grams": 17.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 150,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 3.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/002/700/000/2728/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2746878,
+    "name": "100% Natural Tomato Ketchup",
+    "brand_name": "Hunt's",
+    "upc": "00027000002667",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup",
+    "ingredients": "Tomato Concentrate Made From Vine Ripened Tomatoes, Cane Sugar, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Garlic Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2,
+      10
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbsp (17 g)",
+      "grams": "17",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 150,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 3.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/002/700/000/2667/front_en.23.400.jpg"
+    }
+  },
+  {
+    "id": 395148,
+    "name": "Maltose",
+    "brand_name": "Ctf Brand",
+    "upc": "4712927041580",
+    "category": "Meals",
+    "ingredients": "RICE, WATER AND MALT",
+    "harmful_ingredients": [],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cup (10 g)",
+      "grams": "10",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 40.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 72.0,
+      "carbohydratesG": 9.0,
+      "fiberG": 4.0,
+      "sugarsG": 0.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2188249,
+    "name": "Sliced strawberries in sugar",
+    "brand_name": "Supervalu, Inc.",
+    "upc": "041303045954",
+    "category": "Plant-based foods and beverages, Plant-based foods, Fruits and vegetables based foods, Fruits based foods",
+    "ingredients": "STRAWBERRIES, SUGAR.",
+    "harmful_ingredients": [
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.5 cup (140 g)",
+      "grams": "140",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 120,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 30.0,
+      "fiberG": 3.06,
+      "sugarsG": 25.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2150291,
+    "name": "CORN SYRUP, DARK",
+    "brand_name": "Associated Wholesale Grocers, Inc.",
+    "upc": "070038649540",
+    "category": "Syrups & Molasses",
+    "ingredients": "CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, REFINERY SYRUP, WATER, CONTAINS 2% OR LESS OF: POTASSIUM SORBATE (PRESERVATIVE), CITRIC ACID.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Tbsp",
+      "grams": 30.0,
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 130,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 5.1,
+      "carbohydratesG": 32.0,
+      "fiberG": 0,
+      "sugarsG": 14.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2286132,
+    "name": "DARK CORN SYRUP",
+    "brand_name": "Target Stores",
+    "upc": "085239034101",
+    "category": "Syrups & Molasses",
+    "ingredients": "CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, REFINERS SYRUP, WATER AND POTASSIUM SORBATE (PRESERVATIVE), CITRIC ACID.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Tbsp",
+      "grams": 30.0,
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 130,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 5.1,
+      "carbohydratesG": 32.0,
+      "fiberG": 0,
+      "sugarsG": 14.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2051908,
+    "name": "Chopped Kale Salad",
+    "brand_name": "Whole Foods Market,  Bread & Circus Inc.",
+    "upc": "036406304374",
+    "category": "undefined",
+    "ingredients": "KALE, CINDY'S TAHINI DRESSING HSH [FILTERED WATER, ROASTED GARLIC PUREE (GARLIC WATER), SESAME TAHINI (GROUND SESAME SEEDS), APLE CIDER VINEGAR, SOY SAUCE (WATER, WHEAT SOYBEANS, SALT, ALCOHOL TO RETAIN CONCENTRATE, NON-GMO CORN STARCH, XANTHAN GUM], BEETS, CAULIFLOWER, CARROTS, WALNUTS.",
+    "harmful_ingredients": [
+      "HSH (hydrogenatated starch hydrolysate)",
+      "Salt"
+    ],
+    "foodAttributes": [
+      "en:nuts",
+      9,
+      "en:soybeans",
+      "en:sesame-seeds"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "100g",
+      "grams": "100",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 7.0,
+      "saturatedFatG": 0.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 110,
+      "carbohydratesG": 10.0,
+      "fiberG": 3.0,
+      "sugarsG": 3.0,
+      "proteinsG": 5.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2746026,
+    "name": "Hearty homestyle corned beef hash, corned beef",
+    "brand_name": "Armour",
+    "upc": "00054100019370",
+    "category": "Meats and their products, Meals, Meals with meat, Beef dishes, Corned-beef, Stews",
+    "ingredients": "Beef, Rehydrated Potatoes, Water, Less Than 2% Of: Salt, Sugar, Natural Flavors, Sodium Nitrite, Caramel Color.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)",
+      "Dextrose"
+    ],
+    "foodAttributes": [
+      3,
+      4,
+      5,
+      7,
+      "en:beef"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cup (236 g)",
+      "grams": "236",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 738,
+      "fatG": 51.0,
+      "saturatedFatG": 20.0,
+      "transFatG": 3.02,
+      "cholesterolMg": 147,
+      "sodiumMg": 1670.0,
+      "carbohydratesG": 34.0,
+      "fiberG": 3.18,
+      "sugarsG": 0.992,
+      "proteinsG": 36.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "moderate",
+        "saturated-fat": "moderate",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2519057,
+    "name": "Libby's, corned beef hash",
+    "brand_name": "Conagra Brands Inc",
+    "upc": "00039000031240",
+    "category": "Canned foods, Meats and their products, Meals, Meats, Canned meats, Stews",
+    "ingredients": "Beef and Cooked Corned Beef (Cured With Salt, Sugar, Sodium Nitrite), Rehydrated Potatoes (contains Sodium Metabisulfite), Water, Diced Potatoes, Cooked Beef (Beef, Salt, Sugar, Water, Sodium Nitrite), Contains less than 2% of: Salt, Sugar, Flavorings, Sodium Nitrite.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      10,
+      "en:beef",
+      14
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cup (244 g)",
+      "grams": "244",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 361,
+      "fatG": 18.0,
+      "saturatedFatG": 8.0,
+      "transFatG": 1.0,
+      "cholesterolMg": 65.9,
+      "sodiumMg": 1190.0,
+      "carbohydratesG": 25.0,
+      "fiberG": 1.95,
+      "sugarsG": 2.0,
+      "proteinsG": 23.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "moderate",
+        "saturated-fat": "moderate",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2745474,
+    "name": "Corned Beef Hash",
+    "brand_name": "Libby's",
+    "upc": "00039000085687",
+    "category": "Canned foods, Meats and their products, Meats, Canned meats",
+    "ingredients": "Corned Beef (Cured with Salt, Sugar, Sodium Nitrite), Rehydrated Potatoes, Water, Partially Defatted Chopped Beef, Contains less than 2% of: Gum Arabic, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 can (425 g)",
+      "grams": "425",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 688,
+      "fatG": 44.0,
+      "saturatedFatG": 17.0,
+      "transFatG": 2.0,
+      "cholesterolMg": 140,
+      "sodiumMg": 2350.0,
+      "carbohydratesG": 36.0,
+      "fiberG": 2.98,
+      "sugarsG": 2.0,
+      "proteinsG": 37.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "moderate",
+        "saturated-fat": "moderate",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/003/900/008/5687/front_en.23.400.jpg"
+    }
+  },
+  {
+    "id": 2745422,
+    "name": "Ketchup",
+    "brand_name": "Hunts",
+    "upc": "00027000384916",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup",
+    "ingredients": "Tomato Concentrate made from Vine Ripened Tomatoes, High Fructose Corn Syrup, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose",
+      "Salt"
+    ],
+    "foodAttributes": [
+      10
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbsp (17g)",
+      "grams": 17.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 180,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 3.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/002/700/038/4916/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2745423,
+    "name": "100% Natural Tomato Ketchup",
+    "brand_name": "Hunt's",
+    "upc": "00027000384930",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup, Tomato Ketchup",
+    "ingredients": "Tomato Concentrate Made From Vine Ripened Tomatoes, Cane Sugar, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Garlic Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      10
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbsp (17g)_x000D_",
+      "grams": 17.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 150,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 3.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/002/700/038/4930/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2740041,
+    "name": "100% Natural Tomato Ketchup",
+    "brand_name": "Hunt's",
+    "upc": "00027000384923",
+    "category": "Condiments, Sauces, Tomato sauces, Ketchup, Tomato Ketchup",
+    "ingredients": "Tomato Concentrate Made From Vine Ripened Tomatoes, Cane Sugar, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Garlic Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      10
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbsp (17g)_x000D_",
+      "grams": 17.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 150,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 3.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/002/700/038/4923/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2518100,
+    "name": "Tomato ketchup",
+    "brand_name": "Conagra Brands Inc",
+    "upc": "00027000381847",
+    "category": "Condiments, Sauces, Groceries",
+    "ingredients": "Tomato Concentrate made from Vine Ripened Tomatoes, Sugar, Distilled Vinegar, Salt, Less than 2% of: Onion Powder, Garlic Powder, Natural Flavors.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      5,
+      14
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 Tbsp (17 g)",
+      "grams": "17",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.1,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 160,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 4.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1865997,
+    "name": "Cavalier, Dark Belgian Chocolatier",
+    "brand_name": "Cavalier Nv",
+    "upc": "675714110026",
+    "category": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+    "ingredients": "UNSWEETENED CHOCOLATE, MALTITOL, LACTITOL, INULIN, COCOA BUTTER, SOY LECITHIN AS AN EMULSIFIER, VANILLA FLAVOR.",
+    "harmful_ingredients": [
+      "Lactitol",
+      "Maltitol"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.5 BAR (43 g)",
+      "grams": "43",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 180,
+      "fatG": 14.0,
+      "saturatedFatG": 9.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.16,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 18.0,
+      "fiberG": 6.02,
+      "sugarsG": 0.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1857959,
+    "name": "Dark Chocolate With Stevia Extract",
+    "brand_name": "Chocolat Stella",
+    "upc": "011835319496",
+    "category": "undefined",
+    "ingredients": "COCOA MASS, LACTITOL, INULIN, COCOA BUTTER, EMULSIFIER (SUNFLOWER LECITHIN), VANILLA EXTRACT, SWEETENER (STEVIOL GLYCOSIDES). COCOA: 53% MIN.",
+    "harmful_ingredients": [
+      "Lactitol"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "37g",
+      "grams": "37",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 170,
+      "fatG": 12.0,
+      "saturatedFatG": 7.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 21.0,
+      "fiberG": 6.99,
+      "sugarsG": 0.5,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/001/183/531/9496/front_en.5.400.jpg"
+    }
+  },
+  {
+    "id": 2019454,
+    "name": "Lait Milk Chocolate",
+    "brand_name": "Chocolat Stella",
+    "upc": "011835319427",
+    "category": "undefined",
+    "ingredients": "LACTITOL, COCOA BUTTER, WHOLE MILK POWDER, COCOA MASS, INULIN, EMULSIFIER (SUNFLOWER LECITHIN), FLAVORS, SWEETENER (SUCRALOSE). COCOA: 31% MIN",
+    "harmful_ingredients": [
+      "Lactitol",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "37g",
+      "grams": "37",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 170,
+      "fatG": 12.0,
+      "saturatedFatG": 7.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 9.99,
+      "sodiumMg": 30.0,
+      "carbohydratesG": 21.0,
+      "fiberG": 2.0,
+      "sugarsG": 3.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2489249,
+    "name": "Reduced fat ice cream, vanilla",
+    "brand_name": "Giant Eagle, Inc.",
+    "upc": "03003400288",
+    "category": "Desserts, Frozen foods, Frozen desserts",
+    "ingredients": "MILKFAT AND NONFAT MILK, MALTODEXTRIN, LACTITOL, CELLULOSE GEL, MONO- AND DIGLYCERIDES, CELLULOSE GUM, SUCRALOSE, CARRAGEENAN, NATURAL AND ARTIFICIAL FLAVOR, ANNATTO (COLOR), VITAMIN A PALMITATE.",
+    "harmful_ingredients": [
+      "Annatto",
+      "Carrageenan",
+      "Lactitol",
+      "Sucralose (Splenda)"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      4,
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.666 cup (89 g)",
+      "grams": "89",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 130,
+      "fatG": 3.5,
+      "saturatedFatG": 2.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 15.1,
+      "sodiumMg": 89.9,
+      "carbohydratesG": 24.0,
+      "fiberG": 0.0,
+      "sugarsG": 7.0,
+      "proteinsG": 5.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "moderate",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2638357,
+    "name": "100% lactose free milk",
+    "brand_name": "Meijer,  Meijer  Inc.",
+    "upc": "713733362825",
+    "category": "Dairies, Milks",
+    "ingredients": "MILK, LACTASE ENZYME*, VITAMIN D3 ADDED.",
+    "harmful_ingredients": [],
+    "foodAttributes": [
+      "en:milk",
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cup (240 ml)",
+      "grams": "240",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 149,
+      "fatG": 7.99,
+      "saturatedFatG": 4.99,
+      "transFatG": 0.0,
+      "cholesterolMg": 36.0,
+      "sodiumMg": 125,
+      "carbohydratesG": 13.0,
+      "fiberG": 0.0,
+      "sugarsG": 12.0,
+      "proteinsG": 7.99
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "moderate",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2598893,
+    "name": "Peanuts sugar free chocolate candy",
+    "brand_name": "Russell Stover",
+    "upc": "0077260096807",
+    "category": "Snacks",
+    "ingredients": "CHOCOLATE CANDY {MALTITOL, COCOA BUTTER, CHOCOLATE, SODIUM CASEINATE (MILK), MILK FAT, SOY LECITHIN (EMULSIFIER), VANILLA, SALT, REBIANA (STEVIA EXTRACT)}, PEANUTS, MALTITOL, GUM ARABIC, TAPIOCA STARCH, MALTITOL SYRUP, NATURAL AND ARTIFICIAL FLAVORS, SALT, EDIBLE SHELLAC",
+    "harmful_ingredients": [
+      "Casein (sodium caseinate)",
+      "Maltitol",
+      "Salt"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      "en:soybeans",
+      5,
+      "en:peanuts"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "17 PIECES (30 g)",
+      "grams": "30",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 140,
+      "fatG": 11.0,
+      "saturatedFatG": 5.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.12,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 17.0,
+      "fiberG": 0.992,
+      "sugarsG": 0.0,
+      "proteinsG": 3.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/007/726/009/6807/front_en.4.400.jpg"
+    }
+  },
+  {
+    "id": 470889,
+    "name": "Cool Blasts Peppermint Chews",
+    "brand_name": "Ice Breakers",
+    "upc": "03416006",
+    "category": "Snacks, Sweet snacks, Confectioneries",
+    "ingredients": "XYLITOL; MALTITOL SYRUP; MANNITOL; CONTAINS 2% OR LESS OF: CELLULOSE GUM; MALTITOL; MALTODEXTRIN; NATURAL AND ARTIFICIAL FLAVORS; SOY LECITHIN; ARTIFICIAL COLOR (BLUE 1 LAKE).",
+    "harmful_ingredients": [
+      "Maltitol",
+      "Mannitol",
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      "en:soybeans"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 MINT (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 5.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2298937,
+    "name": "Must cubes spearmint flavored sugar fee chewing gum",
+    "brand_name": "Elite",
+    "upc": "815871012829",
+    "category": "Chewing Gum & Mints",
+    "ingredients": "SWEETENERS (XYLITOL, SORBITOL, ISOMALT, MALTITOL SYRUP, MANNITOL, ACESULFAMESUCARLOSE), CHEWING GUM BASE, ARTIFICIAL FAVORS, GLYCEROL, ARABIC GUM.",
+    "harmful_ingredients": [
+      "Isomalt",
+      "Maltitol",
+      "Mannitol",
+      "Sorbitol",
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 cube (2.1 g)",
+      "grams": 2.1,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 3.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/081/587/101/2829/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 1911595,
+    "name": "Sugar free gum",
+    "brand_name": "Wm. Wrigley Jr. Company",
+    "upc": "022000125071",
+    "category": "Snacks, Sweet snacks, Confectioneries",
+    "ingredients": "SPEARMINT - SORBITOL, GUM BASE, GLYCEROL, NATURAL AND ARTIFICIAL FLAVORS; LESS THAN 2% OF: HYDROGENATED STARCH HYDROLYSATE, ASPARTAME, MANNITOL, ACESULFAME K, SOY LECITHIN, XYLITOL, COLORS (BLUE 1 LAKE, BETA-CAROTENE), BHT (TO MAINTAIN FRESHNESS). PEPPERMINT - SORBITOL, GUM BASE, GLYCEROL, NATURAL AND ARTIFICIAL FLAVORS; LESS THAN 2% OF: HYDROGENATED STARCH HYDROLYSATE, ASPARTAME, MANNITOL, ACESULFAME K, SOY LECITHIN, XYLITOL, BHT (TO MAINTAIN FRESHNESS). WINTERMINT - SORBITOL, GUM BASE, GLYCEROL, NATURAL AND ARTIFICIAL FLAVORS; LESS THAN 2% OF: HYDROGENATED STARCH HYDROLYSATE, ASPARTAME, MANNITOL, ACESULFAME K, SOY LECITHIN, XYLITOL, BHT (TO MAINTAIN FRESHNESS).",
+    "harmful_ingredients": [
+      "Aspartame (Equal, AminoSweet)",
+      "Mannitol",
+      "Sorbitol",
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      2,
+      "en:soybeans"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 PIECE (1.9 g)",
+      "grams": 1.9,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2631849,
+    "name": "Trident Gum Original",
+    "brand_name": "Trident",
+    "upc": "012546014731",
+    "category": "Chewing Gum & Mints",
+    "ingredients": "SORBITOL, GUM BASE, XYLITOL, GLYCERINE, NATURAL AND ARTIFICIAL FLAVOR: LESS THAN 2% OF: ACESULFAME POTASSIUM, ASPARTAME, MANNITOL, SOY LECITHIN, SUCRALOSE.",
+    "harmful_ingredients": [
+      "Acesulfame potassium",
+      "Aspartame (Equal, AminoSweet)",
+      "Mannitol",
+      "Sorbitol",
+      "Sucralose (Splenda)",
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      3,
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 stick",
+      "grams": null,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/001/254/601/4731/front_en.9.400.jpg"
+    }
+  },
+  {
+    "id": 2494671,
+    "name": "ORIGINAL SUGAR FREE GUM, ORIGINAL",
+    "brand_name": "Mondelez International, Inc.",
+    "upc": "012546014724",
+    "category": "Chewing Gum & Mints",
+    "ingredients": "SORBITOL, GUM BASE, XYLITOL, GLYCERINE, NATURAL AND ARTIFICIAL FLAVOR; LESS THAN 2% OF: ACESULFAME POTASSIUM, ASPARTAME, MANNITOL, SOY LECITHIN, SUCRALOSE.",
+    "harmful_ingredients": [
+      "Acesulfame potassium",
+      "Aspartame (Equal, AminoSweet)",
+      "Mannitol",
+      "Sorbitol",
+      "Sucralose (Splenda)",
+      "Xylitol"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 stick",
+      "grams": null,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2269416,
+    "name": "Flavor Enhancer",
+    "brand_name": "Mccormick,  Mccormick & Co.  Inc.",
+    "upc": "052100324159",
+    "category": "Cooking helpers",
+    "ingredients": "INGREDIENTS: MONOSODIUM GLUTAMATE.",
+    "harmful_ingredients": [],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.25 tsp (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/005/210/032/4159/front_en.11.400.jpg"
+    }
+  },
+  {
+    "id": 2449440,
+    "name": "Monosodium Glutmate",
+    "brand_name": "First Street",
+    "upc": "041512143465",
+    "category": "Condiments, Groceries",
+    "ingredients": "MONOSODIUM GLUTAMATE.",
+    "harmful_ingredients": [],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 tsp (1 g)",
+      "grams": "1",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 125,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/004/151/214/3465/front_en.4.400.jpg"
+    }
+  },
+  {
+    "id": 2242656,
+    "name": "Pringles, potato crisps, original, original",
+    "brand_name": "Pringles",
+    "upc": "038000845208",
+    "category": "Snacks, Potato crips",
+    "ingredients": "DRIED POTATOES, OLESTRA (OLEAN BRAND), MALTODEXTRIN AND RICE FLOUR. CONTAINS 2% OR LESS OF: WHEAT STARCH, SALT, DEXTROSE, POLYGLYCEROL, ESTERS*, MONO- AND DI-GLYCERIDES*, ALPHA-TOCOPHEROL ACETATE** (VITAMIN E), TOCOPHEROLS (TO PROTECT FLAVOR), VITAMIN A PALMITATE**, VITAMIN K** AND VITAMIN D**.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Olestra (olean)",
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "28 g",
+      "grams": "28",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 70.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 160,
+      "carbohydratesG": 15.0,
+      "fiberG": 1.01,
+      "sugarsG": 1.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/003/800/084/5208/front_en.8.400.jpg"
+    }
+  },
+  {
+    "id": 2054772,
+    "name": "Reduced Sugar Sweetened Dried Cranberries",
+    "brand_name": "Piggly Wiggly,  Eillien's Candies Inc.",
+    "upc": "034952585117",
+    "category": "undefined",
+    "ingredients": "CRANBERRIES, SUGAR, POLYDEXTROSE, GLYCERINE, SUNFLOWER OIL.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Polydextrose",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "33g",
+      "grams": "33",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 100,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 31.0,
+      "fiberG": 10.0,
+      "sugarsG": 14.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2642930,
+    "name": "HyFiber For Kids",
+    "brand_name": "Medtrition",
+    "upc": "794688085014",
+    "category": "Children's Natural Remedies",
+    "ingredients": "WATER, POLYDEXTROSE, GLYCERIN, FRUCTOOLIGOSACCHARIDES (FOS), CITRIC ACID, NATURAL FLAVOR, POTASSIUM SORBATE (PRESERVATIVE).",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Polydextrose"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 portion (15 ml)",
+      "grams": "15",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 10.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 7.0,
+      "fiberG": 6.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/079/468/808/5014/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 1970087,
+    "name": "Extra fine sea salt + potassium salt blend nature's alternative salt",
+    "brand_name": "Olde Thompson, Inc.",
+    "upc": "021248111297",
+    "category": "Condiments, Groceries",
+    "ingredients": "POTASSIUM CHLORIDE, SEA SALT, RICE FLOUR",
+    "harmful_ingredients": [
+      "Potassium chloride (potassium salt)",
+      "Salt",
+      "Sea salt"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 tsp (0.8 g)",
+      "grams": 0.8,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2171994,
+    "name": "UNCOOKED CHICKEN BREAST WRAPPED IN BACON, TOPPED WITH SPICES, AND STUFFED WITH JALAPENOS AND CREAM CHEESE CONTAINS UP TO 12% SOLUTION OF WATER, POTASSIUM CITRATE, SODIUM DIACETATE, POTASSIUM PHOSPHATE, UNCOOKED CHICKEN BREAST",
+    "brand_name": "J & B Wholesale Distributing Inc.",
+    "upc": "742158789634",
+    "category": "Frozen Dinners & Entrees",
+    "ingredients": "CHICKEN BREAST, WATER. POTASSIUM CITRATE, SODIUM DIACETATE, POTASSIUM PHOSPHATE, WRAPPED WITH: BACON (CURED WITH WATER, SALT, SUGAR, SODIUM PHOSPHATE, SODIUM ERYTHORBATE, SODIUM NITRITE), STUFFED WITH PASTEURIZED PROCESSED MONTEREY JACK CHEESE (CULTURED MILK, WATER, CREAM, SALT, SODIUM PHOSPHATES, LACTIC ACID, ARTIFICIAL COLOR, SORBIC ACID, ENZYMES, POWDERED CELLULOSE(TO PREVENT CAKING), POTASSIUM SORBATE AND NATAMYCIN (PRESERVATIVES), CREAM CHEESE PASTEURIZED MILK AND CREAM CHEESE CULTURE, SALT STABILIZERS CAROB BEAN AND/OR XANTHAN AND/OR GUAR GUMS), DICED GREEN JALAPENO PEPPERS, TOPPED WITH: SALT, DEHYDRATED GARLIC, SPICES(CHILI PEPPER, BLACK PEPPER).",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "6 ONZ",
+      "grams": 170.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 320,
+      "fatG": 18.0,
+      "saturatedFatG": 8.01,
+      "transFatG": 0.0,
+      "cholesterolMg": 116,
+      "sodiumMg": 639,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 31.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2441130,
+    "name": "Barnana, Organic Chewy Banana Bites, The Super Potassium Snack, Apple Cinnamon",
+    "brand_name": "Barnana, Wholesome Valley Foods.",
+    "upc": "857682003122",
+    "category": "Snacks",
+    "ingredients": "ORGANIC BANANAS, ORGANIC APPLES, ORGANIC CEYLON CINNAMON",
+    "harmful_ingredients": [],
+    "foodAttributes": [
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "6 PIECES | ABOUT (40 g)",
+      "grams": "40",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 26.0,
+      "fiberG": 4.0,
+      "sugarsG": 20.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 1,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2452619,
+    "name": "Ready 2go",
+    "brand_name": "MW/TD Inspired, LLC ",
+    "upc": "851324007707",
+    "category": "Energy, Protein & Muscle Recovery Drinks",
+    "ingredients": "FILTERED WATER, WHEY PROTEIN ISOLATE, PEAR JUICE CONCENTRATE, PHOSPHORIC ACID, NATURAL FLAVORS, POTASSIUM SORBATE (PRESERVATIVE), STEVIA LEAF EXTRACT, SALT, FRUIT AND VEGETABLE JUICE FOR COLOR.",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "16 OZA",
+      "grams": 473.0,
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 99.3,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 9.46,
+      "sodiumMg": 18.9,
+      "carbohydratesG": 7.0,
+      "fiberG": 0.0,
+      "sugarsG": 5.01,
+      "proteinsG": 16.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/085/132/400/7707/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2447309,
+    "name": "Cherry bitters",
+    "brand_name": "Fee Brothers, Inc.",
+    "upc": "791863140667",
+    "category": "Alcohol",
+    "ingredients": "WATER, GLYCERIN, NATURAL & ARTIFICIAL FLAVORS (PROPYLENE GLYCOL, WATER, FLAVORS, ALCOHOL), NATURAL FLAVORS (ALCOHOL, WATER, PROPYLENE GLYCOL, FLAVORS) AND CITRIC ACID",
+    "harmful_ingredients": [
+      "Propylene glycol"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.9 GRM",
+      "grams": null,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/079/186/314/0667/front_fr.3.400.jpg"
+    }
+  },
+  {
+    "id": 2176448,
+    "name": "SWEET KETTLE CORN, SWEET",
+    "brand_name": "Topmax Corporation",
+    "upc": "810052343860",
+    "category": "Popcorn, Peanuts, Seeds & Related Snacks",
+    "ingredients": "SUGAR, POPCORN, CORN SYRUP, CANOLA OIL, SOY LECITHIN (AN EMULSIFIER), SALT, ARTIFICIAL VANILLA FLAVOR (PROPYLENE GLYCOL, SUGAR, CARAMEL COLOR), BLUE FOOD COLORING (WATER, PROPYLENE GLYCOL, BLUE #1), YELLOW FOOD COLORING (WATER, PROPYLENE GLYCOL, YELLOW #5), TITANIUM DIOXIDE",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Propylene glycol",
+      "Salt",
+      "Sugar (sucrose)",
+      "Titanium dioxide"
+    ],
+    "foodAttributes": [
+      9
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 ONZ",
+      "grams": 28.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 100,
+      "fatG": 1.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 85.1,
+      "carbohydratesG": 0,
+      "fiberG": 1.01,
+      "sugarsG": 19.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2366595,
+    "name": "CARAMEL APPLE CRISP GOURMET POPCORN, CARAMEL APPLE CRISP",
+    "brand_name": "The Hampton Popcorn Company, Inc.",
+    "upc": "840258806104",
+    "category": "Popcorn, Peanuts, Seeds & Related Snacks",
+    "ingredients": "SUGAR, POPCORN, CORN SYRUP, BROWN SUGAR, SOY LECITHIN (AN EMULSIFIER), CANOLA OIL, SALT, APPLE FLAVOR (SOYBEAN OIL [REFINED], MEDIUM CHAIN TRIGLYCERIDES, BENZYL ALCOHOL, NATURAL FLAVOR), ARTIFICIAL VANILLA FLAVOR (PROPYLENE GLYCOL, SUGAR, CARAMEL COLOR), RED FOOD COLORING (WATER, PROPYLENE GLYCOL, RED #40), BLUE FOOD COLORING (WATER, PROPYLENE GLYCOL, BLUE #1), TITANIUM DIOXIDE, YELLOW FOOD COLORING (WATER, PROPYLENE GLYCOL, YELLOW #5).",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Propylene glycol",
+      "Salt",
+      "Sugar (sucrose)",
+      "Titanium dioxide"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 ONZ",
+      "grams": 28.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 1.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 94.9,
+      "carbohydratesG": 24.0,
+      "fiberG": 1.01,
+      "sugarsG": 18.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1464477,
+    "name": "Original Pork Sausage",
+    "brand_name": "Farmland",
+    "upc": "070247136879",
+    "category": "Sausages, Hotdogs & Brats",
+    "ingredients": "PORK, WATER, SALT, DEXTROSE, FLAVORINGS, BHT, CITRIC ACID, PROPYL GALLATE.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Propyl gallate",
+      "Salt"
+    ],
+    "foodAttributes": [
+      10,
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "56 g (2 oz)",
+      "grams": "56",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 250,
+      "fatG": 23.0,
+      "saturatedFatG": 9.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 59.9,
+      "sodiumMg": 510,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 1.0,
+      "proteinsG": 10.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/007/024/713/6879/front_en.12.400.jpg"
+    }
+  },
+  {
+    "id": 1557146,
+    "name": "Hot & Zesty Pork Sausage",
+    "brand_name": "Farmland",
+    "upc": "070247136862",
+    "category": "Sausages, Hotdogs & Brats",
+    "ingredients": "PORK, WATER, SALT, FLAVORINGS, DEXTROSE, BHT, CITRIC ACID, PROPYL GALLATE.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Propyl gallate",
+      "Salt"
+    ],
+    "foodAttributes": [
+      10,
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "56 g (2 ONZ)",
+      "grams": "56",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 250,
+      "fatG": 23.0,
+      "saturatedFatG": 9.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 54.9,
+      "sodiumMg": 560,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 1.0,
+      "proteinsG": 9.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2742427,
+    "name": "Odoms Tennessee Pride Value Fresh Sausage Trim Tube, 2/5 lb.",
+    "brand_name": "[[Conagra Brands, Inc]]",
+    "upc": "00072290015972",
+    "category": "Meat/Poultry/Other Animals Sausages - Prepared/Processed",
+    "ingredients": "Pork, Water, Salt, Flavorings, Sugar, BHT, Citric Acid, Propyl Gallate",
+    "harmful_ingredients": [
+      "Propyl gallate",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      10
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 Pattie (53g)",
+      "grams": 53.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 20.0,
+      "saturatedFatG": 7.0,
+      "transFatG": 0,
+      "cholesterolMg": 49.8,
+      "sodiumMg": 460,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 1.0,
+      "proteinsG": 8.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1896518,
+    "name": "Pork Sausage Patty",
+    "brand_name": "Signature Pick 5",
+    "upc": "859987061104",
+    "category": "Meats and their products, Frozen foods, Meats, Frozen meats",
+    "ingredients": "PORK, WATER, SALT, SPICES, DEXTROSE, BHT, CITRIC ACID, PROPYL GALLATE.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Propyl gallate",
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 PAN FRIED PATTY (28 g)",
+      "grams": "28",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 130,
+      "fatG": 12.0,
+      "saturatedFatG": 4.0,
+      "transFatG": 0,
+      "cholesterolMg": 30.0,
+      "sodiumMg": 250,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 5.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "high",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2295411,
+    "name": "QUININE TONIC WATER, QUININE",
+    "brand_name": "Filbert's Dist. & Bottling Co., Inc.",
+    "upc": "799189000429",
+    "category": "Water",
+    "ingredients": "CONTAINS: CARBONATED WATER, HIGH FRUCTOSE CORN SYRUP, NATURAL FLAVOR, QUININE AND CITRIC ACID.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose",
+      "Quinine"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "12 OZA",
+      "grams": 355.0,
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 39.0,
+      "carbohydratesG": 23.0,
+      "fiberG": 0,
+      "sugarsG": 23.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2087062,
+    "name": "Nestle, skinny cow, ice cream cones, chocolate mint ganache, chocolate mint ganache",
+    "brand_name": "Dreyer's Grand Ice Cream Inc.",
+    "upc": "789785477176",
+    "category": "Desserts, Frozen foods, Frozen desserts",
+    "ingredients": "SKIM MILK, SUGAR, CORN SYRUP, BLEACHED WHEAT FLOUR, COCOA PROCESSED WITH ALKALI, POWDERED SUGAR (SUGAR, CORN STARCH), POLYDEXTROSE, COCONUT OIL, SOYBEAN OIL, WHEY PROTEIN, SALATRIM OIL, CREAM, COCOA POWDER, SOY LECITHIN, CALCIUM CARBONATE, SALT, OAT FIBER, PALM OIL, INULIN (DIETARY FIBER), CELLULOSE GEL, PROPYLENE GLYCOL MONOSTEARATE, GUAR GUM, MONOGLYCERIDES, CELLULOSE GUM, CAROB BEAN GUM, SORBITOL, VITAMIN A PALMITATE, NATURAL FLAVOR, CARRAGEENAN, VANILLA EXTRACT.",
+    "harmful_ingredients": [
+      "Carrageenan",
+      "Corn Syrup",
+      "Dextrose",
+      "Polydextrose",
+      "Propylene glycol",
+      "Salatrim",
+      "Salt",
+      "Sorbitol",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9,
+      "en:soybeans",
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 CONE (72 g)",
+      "grams": "72",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 170,
+      "fatG": 4.5,
+      "saturatedFatG": 2.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.04,
+      "sodiumMg": 95.0,
+      "carbohydratesG": 28.0,
+      "fiberG": 3.02,
+      "sugarsG": 17.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "moderate",
+        "saturated-fat": "moderate",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2107324,
+    "name": "Nestle, skinny cow, chocolate mousse ganache cones made with low fat ice cream",
+    "brand_name": "Dreyer's Grand Ice Cream Inc.",
+    "upc": "789785969282",
+    "category": "Desserts, Frozen foods, Frozen desserts",
+    "ingredients": "SKIM MILK, SUGAR, WHEAT FLOUR, CORN SYRUP, POWDERED SUGAR (SUGAR, CORN STARCH), POLYDEXTROSE, COCOA PROCESSED WITH ALKALI, COCONUT OIL, SOYBEAN OIL, WHEY PROTEIN CONCENTRATE, SALATRIM OIL, PALM OIL, CREAM, COCOA POWDER, CALCIUM CARBONATE, INULIN (DIETARY FIBER), CELLULOSE GEL, PROPYLENE GLYCOL MONOSTEARATE, SOY LECITHIN, GUAR GUM, SALT, NATURAL FLAVOR, CARAMEL COLOR, CELLULOSE GUM, MONOGLYCERIDES, CAROB BEAN GUM, SORBITOL, CARRAGEENAN, MILKFAT, VITAMIN A PALMITATE.",
+    "harmful_ingredients": [
+      "Carrageenan",
+      "Corn Syrup",
+      "Dextrose",
+      "Polydextrose",
+      "Propylene glycol",
+      "Salatrim",
+      "Salt",
+      "Sorbitol",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      "en:milk",
+      9,
+      "en:soybeans",
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 CONE (72 g)",
+      "grams": "72",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 170,
+      "fatG": 4.5,
+      "saturatedFatG": 2.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.04,
+      "sodiumMg": 79.9,
+      "carbohydratesG": 29.0,
+      "fiberG": 3.02,
+      "sugarsG": 17.0,
+      "proteinsG": 4.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "c",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "low",
+        "saturated-fat": "moderate",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2665262,
+    "name": "Sea Salt Seaweed Snack",
+    "brand_name": "Ocean's Halo",
+    "upc": "851899005399",
+    "category": "Plant-based foods and beverages, Plant-based foods, Seafood, Snacks, Seaweeds and their products, Seaweed products",
+    "ingredients": "ORGANIC SEAWEED, ORGANIC SUNFLOWER OIL, SEA SALT.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sea salt"
+    ],
+    "foodAttributes": [
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "14 ONZ (4 g)",
+      "grams": "4",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 1.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 5.0,
+      "sodiumMg": 40.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 1.0,
+      "sugarsG": 0.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/085/189/900/5399/front_en.10.400.jpg"
+    }
+  },
+  {
+    "id": 2545768,
+    "name": "Sea salt fine crystals",
+    "brand_name": "La Baleine",
+    "upc": "079462002631",
+    "category": "Condiments, Salts, Sea salts, Groceries",
+    "ingredients": "SEA SALT, ANTICAKING AGENTS: MAGNESIUM CARBONATE, MAGNESIUM OXIDE, YELLOW PRUSSIATE OF SODA",
+    "harmful_ingredients": [
+      "Salt",
+      "Sea salt"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/4 tsp (1.4 g)",
+      "grams": 1.4,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": 2,
+      "nutriscore_grade": "not-applicable",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/007/946/200/2631/front_en.7.400.jpg"
+    }
+  },
+  {
+    "id": 2496618,
+    "name": "Pepperoni",
+    "brand_name": "Smithfield Packaged Meats Corp.",
+    "upc": "027815020078",
+    "category": "Meats and their products, Meats, Prepared meats",
+    "ingredients": "PORK, BEEF, CONTAINS 2% OR LESS OF SALT, DEXTROSE, NATURAL FLAVORINGS, DEHYDRATED GRANULATED GARLIC, LACTIC ACID STARTER CULTURE, OLEORESIN OF PAPRIKA, SODIUM NITRITE, POTASSIUM CHLORIDE, BHA, BHT, CITRIC ACID.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Potassium chloride (potassium salt)",
+      "Salt"
+    ],
+    "foodAttributes": [
+      "en:beef",
+      "en:pork"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "15 SLICES (28 g)",
+      "grams": "28",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 150,
+      "fatG": 14.0,
+      "saturatedFatG": 5.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 24.9,
+      "sodiumMg": 250,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 6.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "high",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2017445,
+    "name": "Meijer, applause, low sodium crackers",
+    "brand_name": "Meijer",
+    "upc": "041250939795",
+    "category": "Snacks, Sweet snacks, Biscuits and cakes",
+    "ingredients": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL WITH TBHQ FOR FRESHNESS, SUGAR, CONTAINS 2% OR LESS OF: HIGH FRUCTOSE CORN SYRUP, SALT, LEAVENING (BAKING SODA AND/OR CALCIUM PHOSPHATE), SOY LECITHIN, SODIUM SULFITE, NATURAL FLAVOR.",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose",
+      "Salt",
+      "Sugar (sucrose)",
+      "TBHQ (tert-butylhydroquinone)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:soybeans",
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "5 CRACKERS (16 g)",
+      "grams": "16",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 80.0,
+      "fatG": 4.5,
+      "saturatedFatG": 1.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 30.1,
+      "carbohydratesG": 10.0,
+      "fiberG": 0.0,
+      "sugarsG": 1.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "moderate",
+        "saturated-fat": "high",
+        "sugars": "moderate"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2113131,
+    "name": "Low sodium black beans, low sodium",
+    "brand_name": "Big Y Foods, Inc.",
+    "upc": "018894126928",
+    "category": "Plant-based foods and beverages, Plant-based foods, Legumes and their products, Canned foods, Legumes, Canned plant-based foods, Canned legumes, Canned common beans",
+    "ingredients": "PREPARED BLACK BEANS, WATER, SALT, AND CALCIUM CHLORIDE.",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/2 cup (130 g)",
+      "grams": "130",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 120,
+      "fatG": 1.0,
+      "saturatedFatG": 0.494,
+      "transFatG": 0.0,
+      "cholesterolMg": 0,
+      "sodiumMg": 130,
+      "carbohydratesG": 21.0,
+      "fiberG": 5.98,
+      "sugarsG": 0.0,
+      "proteinsG": 8.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2382349,
+    "name": "Low sodium black beans",
+    "brand_name": "Essential Everyday",
+    "upc": "041303054499",
+    "category": "Plant-based foods and beverages, Plant-based foods, Legumes and their products, Canned foods, Legumes, Canned plant-based foods, Canned legumes, Canned common beans",
+    "ingredients": "PREPARED BLACK BEANS, WATER, SALT, CALCIUM CHLORIDE (ADDED TO PROMOTE FIRMNESS).",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.5 cup (130 g)",
+      "grams": "130",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 130,
+      "carbohydratesG": 20.0,
+      "fiberG": 4.94,
+      "sugarsG": 1.0,
+      "proteinsG": 6.99
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2113142,
+    "name": "Low sodium garbanzo beans, low sodium",
+    "brand_name": "Big Y Foods, Inc.",
+    "upc": "018894126935",
+    "category": "Plant-based foods and beverages, Plant-based foods, Legumes and their products, Canned foods, Legumes, Canned plant-based foods, Canned legumes, Canned common beans",
+    "ingredients": "PREPARED CHICK PEAS, WATER, AND SALT. DISODIUM EDTA ADDED TO PROMOTE COLOR RETENTION.",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [
+      9,
+      4,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/2 cup (130 g)",
+      "grams": "130",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 1.0,
+      "saturatedFatG": 0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0,
+      "sodiumMg": 130,
+      "carbohydratesG": 20.0,
+      "fiberG": 7.02,
+      "sugarsG": 0.0,
+      "proteinsG": 6.99
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "a",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2724381,
+    "name": "IQF Sliced Apples- No Sulfites",
+    "brand_name": "CHERRY CENTRAL",
+    "upc": "00070283091033",
+    "category": "Fruit - Prepared/Processed",
+    "ingredients": "Apples, Water, Salt, Ascorbic Acid, Citric Acid",
+    "harmful_ingredients": [
+      "Salt"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/2 cup",
+      "grams": 100.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 50.0,
+      "fatG": 0.07,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 42.0,
+      "carbohydratesG": 12.1,
+      "fiberG": 2.8,
+      "sugarsG": 8.32,
+      "proteinsG": 0.26
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2010644,
+    "name": "Fruit Bits",
+    "brand_name": "Sun-Maid",
+    "upc": "041143070000",
+    "category": "undefined",
+    "ingredients": "RAISINS, GOLDEN RAISINS (SULFUR DIOXIDE (SULFITES) AS A PRESERVATIVE), DRIED APRICOTS (SULFUR DIOXIDE (SULFITES) AS A PRESERVATIVE), DRIED APPLES (POTASSIUM METABISULFITE AND SODIUM SULFITE AND AS PRESERVATIVES), DRIED PEACHES (SULFUR DIOXIDE (SULFITES) AS A PRESERVATIVE), CRANBERRIES (CRANBERRIES, SUGAR).",
+    "harmful_ingredients": [
+      "Sugar (sucrose)",
+      "Sulfites (sulfur dioxide, sodium bisulfite)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:sulphur-dioxide-and-sulphites"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "40g",
+      "grams": "40",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 120,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 24.8,
+      "carbohydratesG": 30.0,
+      "fiberG": 2.0,
+      "sugarsG": 24.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 3,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "low",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2253602,
+    "name": "Worcestershire sauce",
+    "brand_name": "Stater Bros. Markets Inc.",
+    "upc": "074175264697",
+    "category": "Condiments, Sauces, Worcestershire sauces, Groceries",
+    "ingredients": "WATER, HIGH FRUCTOSE CORN SYRUP, WORCESTERSHIRE SAUCE (DISTILLED VINEGAR, MOLASSES, CORN SYRUP (SULFITES), WATER, SALT, CARAMEL COLOR (SULFITES), GARLIC*, SUGAR, SPICES (SULFITES), TAMARIND (SULFITES), NATURAL FLAVOR), DISTILLED VINEGAR, SALT, LESS THAN 2% OF: ONION JUICE, GARLIC JUICE, SPICES, ANCHOVIES, CARAMEL COLOR",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Fructose",
+      "Salt",
+      "Sugar (sucrose)",
+      "Sulfites (sulfur dioxide, sodium bisulfite)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:fish"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tsp (5 ml)",
+      "grams": "5",
+      "unit": "ml"
+    },
+    "nutritionalValue": {
+      "energyKcal": 5.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 75.0,
+      "carbohydratesG": 1.0,
+      "fiberG": 0.0,
+      "sugarsG": 1.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "low",
+        "salt": "high",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/007/417/526/4697/front_en.4.400.jpg"
+    }
+  },
+  {
+    "id": 2667678,
+    "name": "TROPICAL TIE-DYE MINI ROLLS, TROPICAL TIE-DYE",
+    "brand_name": "General Mills, Inc.",
+    "upc": "016000207219",
+    "category": "Candy",
+    "ingredients": "CORN SYRUP, SUGAR, PEAR PUREE, MALTODEXTRIN, PALM AND/OR PALM KERNEL OIL. CONTAINS 2% OR LESS OF: CITRIC ACID, SODIUM CITRATE, MONOGLYCERIDES, FRUIT PECTIN, MALIC ACID, VITAMIN C (ASCORBIC ACID), NATURAL FLAVOR, COLOR (RED 40, YELLOWS 5 & 6, BLUE 1).",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 roll",
+      "grams": 10.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 40.0,
+      "fatG": 0.5,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 40.0,
+      "carbohydratesG": 9.0,
+      "fiberG": 0,
+      "sugarsG": 5.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2072844,
+    "name": "Tie-Dye Cookie Kit",
+    "brand_name": "Hello Kitty",
+    "upc": "844527030115",
+    "category": "Snacks, Sweet snacks, Biscuits and cakes, Cakes, Cooking helpers, Pastry helpers, Baking Mixes, Dessert mixes, Cake mixes",
+    "ingredients": "SUGAR COOKIE MIX: ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, NATURAL AND ARTIFICIAL FLAVORS, BAKING POWDER (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORN STARCH, MONOCALCIUM PHOSPHATE) SODIUM BICARBONATE, SALT. FROSTING MIX: CONFECTIONER'S SUGAR (SUGAR, CORN STARCH), NATURAL AND ARTIFICIAL FLAVORS. COLOR POWDER: DEXTROSE, RED 40, RED 40 LAKE.",
+    "harmful_ingredients": [
+      "Dextrose",
+      "Salt",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      9,
+      "en:gluten"
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "0.05 OF PACKAGE (14 g)",
+      "grams": "14",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 50.0,
+      "fatG": 0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 50.0,
+      "carbohydratesG": 12.0,
+      "fiberG": 0.0,
+      "sugarsG": 5.0,
+      "proteinsG": 1.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {
+        "salt": "moderate",
+        "saturated-fat": "low",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 1079143,
+    "name": "Tropical Tie-Dye Fruit Flavored Snacks Rolls, Tropical Tie-Dye",
+    "brand_name": "FRUIT ROLL-UPS",
+    "upc": "160001397002",
+    "category": "Snacks, Sweet snacks, Confectioneries",
+    "ingredients": "CORN SYRUP, DRIED CORN SYRUP, SUGAR, PEAR PUREE CONCENTRATE, PALM OIL. CONTAINS 2% OR LESS OF: CITRIC ACID, SODIUM CITRATE, FRUIT PECTIN, MONOGLYCERIDES, MALIC ACID, VITAMIN C (ASCORBIC ACID), ACETYLATED MONOGLYCERIDES, NATURAL FLAVOR, COLOR (RED 40, YELLOWS 5 & 6, BLUE 1).",
+    "harmful_ingredients": [
+      "Corn Syrup",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 RollI (14 g)",
+      "grams": "14",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 50.0,
+      "fatG": 1.0,
+      "saturatedFatG": 0.5,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 50.0,
+      "carbohydratesG": 11.0,
+      "fiberG": 0,
+      "sugarsG": 7.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "e",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "moderate",
+        "saturated-fat": "moderate",
+        "sugars": "high"
+      }
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2625558,
+    "name": "TIE-DYE EASTER EGG SUGAR COOKIE KIT, TIE-DYE EASTER EGG",
+    "brand_name": "Target Stores",
+    "upc": "085239257852",
+    "category": "Cake, Cookie & Cupcake Mixes",
+    "ingredients": "COOKIE MIX (WHEAT FLOUR ENRICHED [WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], SUGAR, NATURAL AND ARTIFICIAL FLAVORS, BAKING POWDER [SODIUM ACID PYROPHOSPHATE, BAKING SODA, CORN STARCH, MONOCALCIUM PHOSPHATE], BAKING SODA, SALT), ROYAL ICING MIX (POWDERED SUGAR [SUGAR, CORN STARCH], EGG WHITE POWDER, CREAM OF TARTAR, NATURAL AND ARTIFICIAL FLAVOR), ICING COLOR PACKETS (WATER, SUGAR, GLYCERIN, YELLOW 5, RED 3, MODIFIED CORN STARCH, BLUE 1, BLUE 2, CITRIC ACID, XANTHAN GUM, POTASSIUM SORBATE [PRESERVATIVE], SODIUM BENZOATE [PRESERVATIVE]).",
+    "harmful_ingredients": [
+      "Salt",
+      "Sodium benzoate (benzoic acid)",
+      "Sugar (sucrose)"
+    ],
+    "foodAttributes": [
+      2,
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1/8 of package",
+      "grams": 30.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 110,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 95.1,
+      "carbohydratesG": 25.0,
+      "fiberG": 0.0,
+      "sugarsG": 11.0,
+      "proteinsG": 2.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2276032,
+    "name": "1-2-3 100% canola oil",
+    "brand_name": "Fabrica De Jabon La Corona Sa",
+    "upc": "012005000602",
+    "category": "en:canola-oils",
+    "ingredients": "CANOLA OIL, TBHQ (ANTIOXIDANT).",
+    "harmful_ingredients": [
+      "TBHQ (tert-butylhydroquinone)"
+    ],
+    "foodAttributes": [
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 tbs",
+      "grams": 14.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 14.0,
+      "saturatedFatG": 1.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 2,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "high",
+        "salt": "low",
+        "saturated-fat": "high",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/001/200/500/0602/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2485330,
+    "name": "Smoked Norwegian salmon slices",
+    "brand_name": "Foppen",
+    "upc": "840137100187",
+    "category": "Seafood, Fishes, Fatty fishes, Salmons, Smoked fishes, Smoked salmons",
+    "ingredients": "ATLANTIC SALMON (SALMO SALAR), SALT, YEAST EXTRACT, DISTILLED VINEGAR POWDER, FISH GELATIN (COD, POLLOCK AND/OR HADDOCK), TRANSGLUTAMINASE, SMOKE. COLOR ADDED. FISH GELATIN / TRANSGLUTAMINASE: A FIRMING AGENT WHICH IS CREATED FROM COD, POLLOCK AND/OR HADDOCK.",
+    "harmful_ingredients": [
+      "Salt",
+      "Transglutaminase (\"meat glue\")"
+    ],
+    "foodAttributes": [
+      4,
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 slices (56 g)",
+      "grams": "56",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 100,
+      "fatG": 5.0,
+      "saturatedFatG": 1.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 34.7,
+      "sodiumMg": 730,
+      "carbohydratesG": 0.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 12.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "d",
+      "nutrient_levels": {
+        "fat": "moderate",
+        "salt": "high",
+        "saturated-fat": "moderate",
+        "sugars": "low"
+      }
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/084/013/710/0187/front_en.10.400.jpg"
+    }
+  },
+  {
+    "id": 2484499,
+    "name": "Wild Smoked Sockeye Salmon Slices",
+    "brand_name": "Berger Paints Trinidad Limited",
+    "upc": "840137100767",
+    "category": "Fish & Seafood",
+    "ingredients": "SALMON: SOCKEYE SALMON 94.5% (ONCORHYNCHUS NERKA), SALT, VINEGAR, DISTILLED VINEGAR POWDER, FISH GELATIN 0.1% (COD, POLLOCK AND/OR HADDOCK), TRANSGLUTAMINASE, DILL, BLACK PEPPER, PAPRIKA, PARSLEY, SMOKE. COLOR ADDED. FISH GELATIN / TRANSGLUTAMINASE: A FIRMING AGENT WHICH IS CREATED FROM COD, POLLOCK AND/OR HADDOCK. HONEY-MUSTARD-DILL SAUCE: WATER, VINEGAR, SUGAR, HONEY, CANOLA OIL, MODIFIED CORN STARCH, MUSTARDFLOUR, SALT, DILL, THICKENER: XANTHAN GUM, PRESERVATIVE: POTASSIUM SORBATE, SPICES, NATURAL MUSTARD FLAVOR, CARROT-EXTRACT.",
+    "harmful_ingredients": [
+      "Salt",
+      "Sugar (sucrose)",
+      "Transglutaminase (\"meat glue\")"
+    ],
+    "foodAttributes": [
+      4,
+      5
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "2 ONZ",
+      "grams": 56.0,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 80.1,
+      "fatG": 2.0,
+      "saturatedFatG": 0.498,
+      "transFatG": 0.0,
+      "cholesterolMg": 20.2,
+      "sodiumMg": 750,
+      "carbohydratesG": 5.0,
+      "fiberG": 0.0,
+      "sugarsG": 4.0,
+      "proteinsG": 12.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/084/013/710/0767/front_en.3.400.jpg"
+    }
+  },
+  {
+    "id": 2667320,
+    "name": "Xylitol",
+    "brand_name": "NOW® Real Food",
+    "upc": "733739069863",
+    "category": "Granulated, Brown & Powdered Sugar",
+    "ingredients": "XYLITOL.",
+    "harmful_ingredients": [
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      5,
+      6
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "8g",
+      "grams": "8",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 20.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0.0,
+      "transFatG": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 8.0,
+      "fiberG": 0.0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "unknown",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2372514,
+    "name": "XYLITOL SWEETENER PACKETS, XYLITOL",
+    "brand_name": "Now Health Group Inc.",
+    "upc": "733739069900",
+    "category": "Granulated, Brown & Powdered Sugar",
+    "ingredients": "XYLITOL, SILICON DIOXIDE (2%).",
+    "harmful_ingredients": [
+      "Xylitol"
+    ],
+    "foodAttributes": [
+      1
+    ],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 packet",
+      "grams": null,
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0,
+      "carbohydratesG": 0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2654926,
+    "name": "SUPREME STEVIA WITH XYLITOL, SUPREME WITH XYLITOL",
+    "brand_name": "Stevita Co.",
+    "upc": "617928400012",
+    "category": "Granulated, Brown & Powdered Sugar",
+    "ingredients": "XYLITOL AND USDA CERTIFIED ORGANIC STEVITA STEVIA",
+    "harmful_ingredients": [
+      "Xylitol"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "1 packet",
+      "grams": 1.0,
+      "unit": "GRM"
+    },
+    "nutritionalValue": {
+      "energyKcal": 0.0,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 0.0,
+      "fiberG": 0,
+      "sugarsG": 0.0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": null,
+      "nutriscore_grade": null,
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": null
+    }
+  },
+  {
+    "id": 2593937,
+    "name": "Xylitol Sweetener",
+    "brand_name": "Epic, Epic Xylitol",
+    "upc": "898414001047",
+    "category": "Édulcorants,Additifs alimentaires,Succédanés du sucre,Édulcorants naturels,Xylitol",
+    "ingredients": "XYLITOL",
+    "harmful_ingredients": [
+      "Xylitol"
+    ],
+    "foodAttributes": [],
+    "youtube_video_id": null,
+    "servingSize": {
+      "text": "4 g",
+      "grams": "4",
+      "unit": "g"
+    },
+    "nutritionalValue": {
+      "energyKcal": 9.6,
+      "fatG": 0.0,
+      "saturatedFatG": 0,
+      "transFatG": 0,
+      "cholesterolMg": 0,
+      "sodiumMg": 0.0,
+      "carbohydratesG": 4.0,
+      "fiberG": 0,
+      "sugarsG": 0,
+      "proteinsG": 0.0
+    },
+    "scores": {
+      "nova_group": 4,
+      "nutriscore_grade": "not-applicable",
+      "nutrient_levels": {}
+    },
+    "media": {
+      "photo": "https://images.openfoodfacts.org/images/products/089/841/400/1047/front_en.13.400.jpg"
+    }
+  }
+]

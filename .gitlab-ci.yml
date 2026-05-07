@@ -1,0 +1,147 @@
+stages:
+  - build
+  - test
+
+variables:
+  CORS_ORIGINS: "http://localhost:5173,http://127.0.0.1:5173"
+  HARMFUL_INGREDIENTS_JSON: "app/app/data/harmfulIngredients.json"
+  SEED_RESET: "0"
+  SEED_ENRICH: "0"
+  
+before_script:
+  - date
+  - uname -p
+  - uname -s
+  - printenv | sort
+
+build_frontend:
+  stage: build
+  image: node:20
+  cache:
+    paths:
+      - snacktruth-app/node_modules/
+  script:
+    - cd snacktruth-app
+    - npm ci || npm install
+    - npm run build
+    - test -f dist/index.html
+  artifacts:
+    paths:
+      - snacktruth-app/dist/
+
+backend_tests:
+  stage: test
+  image: python:3.11
+  script:
+    - cd snacktruth-backend
+    - pip install -r requirements.txt
+    - python -m pytest tests/ -v
+  only:
+    - merge_requests
+    - main
+    - develop
+
+
+frontend_python_tests:
+  stage: test
+  image: node:20
+  needs:
+    - build_frontend
+  before_script:
+    - apt-get update && apt-get install -y python3 python3-pip python3-venv wget gnupg
+    - wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | apt-key add -
+    - sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
+    - apt-get update
+    - apt-get install -y google-chrome-stable
+
+    - python3 -m venv /venv
+    - source /venv/bin/activate
+    - pip install selenium webdriver-manager
+    - pwd
+    - cd snacktruth-backend
+    - pip install -r requirements.txt
+    - flask run --debug &
+    - sleep 10
+    - cd ..
+
+    
+  script:
+    - cd snacktruth-app
+    - npm install -g serve
+    - npx serve -s dist -l 5173 &
+    - sleep 10
+    - python3 -m unittest discover -s tests -p "test_*.py"
+
+frontend_tests:
+  stage: test
+  image: node:20
+  script:
+    - cd snacktruth-app
+    - npm test || echo "No tests defined"
+
+postman_tests_external:
+  stage: test
+  image:
+    name: postman/newman:alpine
+    entrypoint: [""]
+  variables:
+    BASE_URL: "$EXTERNAL_BASE_URL"
+  script:
+    - mkdir -p newman
+    - newman run snacktruth-backend/postman/collection.json \
+        -e snacktruth-backend/postman/env.json \
+        --reporters cli,htmlextra,junit \
+        --reporter-htmlextra-export newman/report.html \
+        --reporter-junit-export newman/junit.xml \
+        --bail
+  artifacts:
+    when: always
+    paths:
+      - newman/report.html
+      - newman/junit.xml
+    reports:
+      junit: newman/junit.xml
+  rules:
+    - if: '$EXTERNAL_BASE_URL'
+    
+api_tests_compose:
+  stage: test
+  image: docker:27
+  services:
+    - name: docker:27-dind
+      command: ["--tls=false"]
+  variables:
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_DRIVER: overlay2
+  before_script:
+    - apk add --no-cache docker-compose
+  script:
+    - cd snacktruth-backend
+    - |
+        echo "[CI] PWD: $(pwd)"
+        echo "[CI] Creating .env for docker compose"
+        cat > .env <<EOF
+        FLASK_ENV=${FLASK_ENV:-production}
+        DATABASE_URL=${DATABASE_URL}
+        FDC_API_KEY=${FDC_API_KEY}
+        CORS_ORIGINS=${CORS_ORIGINS}
+        HARMFUL_INGREDIENTS_JSON=${HARMFUL_INGREDIENTS_JSON}
+        SEED_RESET=${SEED_RESET:-0}
+        SEED_ENRICH=${SEED_ENRICH:-0}
+        VITE_BACKEND_BASE=${VITE_BACKEND_BASE}
+        VITE_GITLAB_BASE=${VITE_GITLAB_BASE}
+        VITE_GITLAB_PROJECT_ID=${VITE_GITLAB_PROJECT_ID}
+        VITE_GITLAB_TOKEN=${VITE_GITLAB_TOKEN}
+        EOF
+        echo "[CI] .env created. Directory listing:"; ls -la
+        echo "[CI] .env keys (masked values):"; awk -F= '{print $1"=***"}' .env
+        echo "[CI] docker compose version:"; docker compose version || true
+    - docker compose up --build --abort-on-container-exit --exit-code-from newman
+  artifacts:
+    when: always
+    paths:
+      - snacktruth-backend/newman/
+    reports:
+      junit: snacktruth-backend/newman/junit.xml
+  after_script:
+    - cd snacktruth-backend && docker compose down -v

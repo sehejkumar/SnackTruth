@@ -1,0 +1,58 @@
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: snacktruth
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build:
+      context: .            # <-- we're inside snacktruth-backend
+      dockerfile: dockerfile
+    working_dir: /app
+    entrypoint: ["/app/entrypoint.sh"]
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/snacktruth
+      - FLASK_ENV=production
+    env_file:
+      - ./.env
+    volumes:
+      - ./:/app             # <-- mount this folder into /app
+    ports:
+      - "5000:5000"         # optional locally
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:5000/api/ping', timeout=2)\" || exit 1"]
+      interval: 3s
+      timeout: 2s
+      retries: 50
+
+  newman:
+    image: postman/newman:alpine
+    depends_on:
+      web:
+        condition: service_healthy
+    volumes:
+      - ./postman:/etc/newman:ro
+      - ./newman:/reports
+    command: >
+      run /etc/newman/collection.json
+      -e /etc/newman/ci.postman_environment.json
+      --reporters cli,junit
+      --reporter-junit-export /reports/junit.xml
+      --bail
+
+volumes:
+  db_data:

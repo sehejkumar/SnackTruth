@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="SnackTruth API — v1" tests="22" time="0.812">
+  <testsuite name="Health / Ping" id="38acbf30-9319-4fe1-a8a6-824bc267458d" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.183"/>
+  <testsuite name="Brands / List Brands (paged)" id="7091873d-451e-4528-b5ff-492a88183b4e" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.150"/>
+  <testsuite name="Brands / List Brands (all)" id="f8c17461-a802-4277-b283-a5a6e7cb5696" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.037"/>
+  <testsuite name="Brands / Get Brand by ID" id="857bd68a-7ab6-4486-a0df-ad04ec42d369" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.068"/>
+  <testsuite name="Brands / Search Brands" id="716a04fd-a950-4348-b32a-a73e6c146d2a" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.056"/>
+  <testsuite name="Brands / Brand’s Foods" id="ec8dbb8d-1631-45b6-b062-d528711f68e4" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.016"/>
+  <testsuite name="Foods / List Foods (paged)" id="87c6fee4-65f3-4d5b-a4d3-e92a4ef86eb4" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.043"/>
+  <testsuite name="Foods / List Foods (all)" id="b8ecd0e4-96ea-4d2b-93c5-437c1d3246be" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.048"/>
+  <testsuite name="Foods / Get Food by ID" id="dbf1ab39-8619-4b30-ab9c-f06c8c4550e8" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.023"/>
+  <testsuite name="Foods / Search Foods" id="2b30bc04-4baf-4835-a89b-9660cd223d79" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.021"/>
+  <testsuite name="Foods / Foods with Includes" id="936e5521-6089-4ee2-aae8-729e207d7ded" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.021"/>
+  <testsuite name="Ingredients / List Ingredients (paged)" id="d214a06f-fe73-43fb-8313-1eede296549e" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.015"/>
+  <testsuite name="Ingredients / List Ingredients (all)" id="c900ae87-ab1a-47d4-bf43-023aee569c4d" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.016"/>
+  <testsuite name="Ingredients / Get Ingredient by ID" id="210d3e36-c091-4ebf-b49a-ad7d10952a80" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.012"/>
+  <testsuite name="Ingredients / Search Ingredients" id="1164a950-23e9-4b51-9e7f-979124d161b7" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.017"/>
+  <testsuite name="Ingredients / Ingredient’s Brands" id="78718b2b-f2e9-4ff4-b416-e2d9c081b963" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.017"/>
+  <testsuite name="Harmful Ingredients / List Harmful Ingredients (paged)" id="854a32c5-d050-4bf3-8100-cbb8d24555dd" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.008"/>
+  <testsuite name="Harmful Ingredients / List Harmful Ingredients (all)" id="5ec25eca-bc00-4f24-b3b1-d10b4589792b" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.010"/>
+  <testsuite name="Harmful Ingredients / Get Harmful Ingredient by ID" id="be8085ab-5f6b-4d5a-9bda-334d00800ad1" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.011"/>
+  <testsuite name="Harmful Ingredients / Search Harmful Ingredients" id="fa6cceeb-a8d9-46e0-8493-bcaa93cbcbf6" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.008"/>
+  <testsuite name="Examples / Example: Yogurt brand object" id="2ea6bbbd-ca80-4ff0-8c86-a413e4324d9c" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.013"/>
+  <testsuite name="Examples / Example: First page of foods incl. brand+ingredients" id="2feb3124-2e58-45a8-87ff-fbe889e43e96" timestamp="2025-10-23T03:45:18.949Z" tests="0" failures="0" errors="0" time="0.019"/>
+</testsuites>
